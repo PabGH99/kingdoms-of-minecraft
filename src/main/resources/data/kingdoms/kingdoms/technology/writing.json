@@ -1,0 +1,11 @@
+{
+  "sort": 210,
+  "icon": "minecraft:writable_book",
+  "branch": "society",
+  "cost": 40,
+  "coins": 16,
+  "common": 3,
+  "effects": {
+    "learning": 0.2
+  }
+}

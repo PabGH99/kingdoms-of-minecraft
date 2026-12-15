@@ -1,0 +1,107 @@
+{
+  "sort": 90,
+  "castle": "maritime",
+  "trait": {
+    "trade": 0.25,
+    "voyage": 1.15
+  },
+  "yields": {
+    "food": 1.2,
+    "stone": 0.9
+  },
+  "houses": {
+    "stone": "diorite",
+    "swaps": {
+      "white_terracotta": "calcite",
+      "oak_stairs": "dark_prismarine_stairs",
+      "oak_slab": "dark_prismarine_slab"
+    }
+  },
+  "colors": [
+    "blue",
+    "cyan",
+    "light_blue"
+  ],
+  "faith": "kingdoms:tide",
+  "names": {
+    "start": [
+      "Por",
+      "Mar",
+      "Cal",
+      "Sal",
+      "Lib",
+      "Cor",
+      "On",
+      "Mir",
+      "Ven"
+    ],
+    "middle": [
+      "to",
+      "e",
+      "a",
+      "pi",
+      "du"
+    ],
+    "end": [
+      "mare",
+      "lido",
+      "onda",
+      "faro",
+      "brezza",
+      "scoglio",
+      "nave",
+      "perla"
+    ],
+    "people": [
+      "Marino",
+      "Nerea",
+      "Doria",
+      "Ondina",
+      "Andrea",
+      "Perla",
+      "Corrado",
+      "Serena",
+      "Nettuno",
+      "Galatea"
+    ],
+    "dynasties": [
+      "Dandolo",
+      "Altomare",
+      "Delfino",
+      "Tempesta",
+      "Corallo",
+      "Mezzavela"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "prismarine_bricks",
+      "prismarine"
+    ],
+    "wall": [
+      "calcite",
+      "polished_diorite"
+    ],
+    "rampart": [
+      "polished_diorite",
+      "calcite"
+    ],
+    "road": [
+      "gravel",
+      "sand",
+      "prismarine"
+    ],
+    "trim": "dark_prismarine",
+    "pillar": "stripped_oak_log",
+    "floor": "oak_planks",
+    "inlay": "prismarine_bricks",
+    "roof_block": "dark_prismarine",
+    "roof_stairs": "dark_prismarine_stairs",
+    "roof_slab": "dark_prismarine_slab",
+    "stone": "prismarine",
+    "wood": "oak",
+    "glass": "light_blue_stained_glass_pane",
+    "light": "lantern",
+    "roof": "hip"
+  }
+}

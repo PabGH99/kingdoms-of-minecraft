@@ -1,0 +1,42 @@
+{
+  "sort": 220,
+  "icon": "minecraft:knowledge_book",
+  "purpose": "learning",
+  "look": {
+    "shape": "hall",
+    "width": 21,
+    "depth": 21,
+    "storeys": 4,
+    "banners": true,
+    "furnishing": [
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:lectern",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:cartography_table"
+    ]
+  },
+  "technology": "kingdoms:philosophy",
+  "wonder": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 600,
+        "stone": 350,
+        "iron": 70,
+        "tools": 20
+      },
+      "coins": 450,
+      "labour": 70,
+      "hands": 8,
+      "effects": {
+        "learning": 1.2
+      },
+      "upkeep": 2
+    }
+  ]
+}

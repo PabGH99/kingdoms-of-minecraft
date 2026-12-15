@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "W": "minecraft:red_wool",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "GWG",
+    "PWP",
+    "PPP"
+  ],
+  "result": {
+    "id": "kingdoms:throne"
+  }
+}

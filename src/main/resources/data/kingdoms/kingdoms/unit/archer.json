@@ -1,0 +1,21 @@
+{
+  "sort": 30,
+  "icon": "minecraft:bow",
+  "texture": "kingdoms:textures/entity/soldier/archer.png",
+  "role": "archer",
+  "health": 20,
+  "damage": 2.4,
+  "gear": {
+    "mainhand": "minecraft:bow"
+  },
+  "coins": 5,
+  "kit": {
+    "wood": 8
+  },
+  "days": 3,
+  "wage": 1.0,
+  "share": 2,
+  "from": [
+    "kingdoms:recruit"
+  ]
+}

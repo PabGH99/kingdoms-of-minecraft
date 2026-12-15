@@ -1,0 +1,54 @@
+{
+  "sort": 120,
+  "icon": "minecraft:brewing_stand",
+  "purpose": "welfare",
+  "look": {
+    "shape": "hall",
+    "width": 13,
+    "depth": 11,
+    "storeys": 1,
+    "banners": false,
+    "furnishing": [
+      "minecraft:white_bed",
+      "minecraft:white_bed",
+      "minecraft:white_bed",
+      "minecraft:white_bed",
+      "minecraft:cauldron",
+      "minecraft:brewing_stand",
+      "minecraft:barrel",
+      "minecraft:bookshelf"
+    ]
+  },
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 40,
+        "iron": 5
+      },
+      "coins": 35,
+      "labour": 7,
+      "hands": 3,
+      "effects": {
+        "comfort": 3,
+        "growth": 0.1
+      },
+      "upkeep": 1.0
+    },
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 60,
+        "iron": 10
+      },
+      "coins": 100,
+      "labour": 9,
+      "hands": 3,
+      "effects": {
+        "comfort": 6,
+        "growth": 0.2
+      },
+      "upkeep": 2.0
+    }
+  ]
+}

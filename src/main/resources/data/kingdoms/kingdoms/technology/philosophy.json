@@ -1,0 +1,14 @@
+{
+  "sort": 250,
+  "icon": "minecraft:soul_lantern",
+  "branch": "society",
+  "cost": 240,
+  "coins": 96,
+  "requires": [
+    "kingdoms:medicine",
+    "kingdoms:coinage"
+  ],
+  "effects": {
+    "learning": 0.3
+  }
+}

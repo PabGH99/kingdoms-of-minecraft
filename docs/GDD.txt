@@ -1,0 +1,1187 @@
+KINGDOMS OF MINECRAFT
+Documento di progetto completo
+Game Design Document e specifiche funzionali preliminari
+
+============================================================
+1. IDENTITÀ DEL PROGETTO
+============================================================
+
+Nome di lavoro: Kingdoms of Minecraft
+Piattaforma: Minecraft Java Edition
+Mod loader scelto: Fabric
+Tipo di progetto: mod complessa di simulazione medievale, gestione di regni, diplomazia, economia, popolazione, eserciti e conquista territoriale.
+
+VISIONE GENERALE
+
+La mod deve trasformare il mondo di Minecraft in un ecosistema geopolitico vivo. I villaggi non devono essere semplici gruppi di case con abitanti che svolgono poche attività: devono diventare insediamenti organizzati, con una popolazione che lavora, produce risorse, commercia, costruisce, difende il territorio e obbedisce a un sovrano.
+
+Nel mondo devono esistere numerosi regni controllati dall'intelligenza artificiale. Questi regni devono poter crescere, prosperare, commerciare, stringere alleanze, dichiarare guerre, conquistare territori, perdere territori, attraversare crisi economiche e politiche e arrivare persino a diventare grandi potenze. Il giocatore deve poter entrare in questo sistema, conquistare insediamenti, governare una propria nazione, diventare imperatore e influenzare gli equilibri del mondo.
+
+L'obiettivo non è aggiungere soltanto nuove strutture o nuovi mob. L'obiettivo è realizzare un sistema interconnesso nel quale ogni decisione possa avere conseguenze sulla popolazione, sull'economia, sulla stabilità del regno, sugli altri sovrani e sulla situazione geopolitica.
+
+PRINCIPI FONDAMENTALI
+
+- Il mondo deve continuare a sembrare e a funzionare come Minecraft, ma con una dimensione politica e gestionale molto più profonda.
+- Gli insediamenti devono essere distribuiti nel mondo e appartenere a regni diversi oppure essere indipendenti.
+- I regni controllati dall'IA devono agire autonomamente, senza aspettare che il giocatore intervenga.
+- Le strutture devono esistere realmente nel mondo e le attività vicine al giocatore devono essere rappresentate attraverso entità e comportamenti visibili.
+- Le attività lontane dal giocatore devono continuare in forma semplificata o astratta, senza obbligare il gioco a mantenere caricati enormi numeri di chunk.
+- Le decisioni del sovrano devono contare. In particolare, nessuna espansione edilizia o territoriale interna di un insediamento deve partire senza l'autorizzazione del suo sovrano.
+- Le meccaniche devono essere collegate: per esempio, la mancanza di cibo deve influenzare la popolazione e la stabilità, mentre una guerra prolungata deve avere un costo economico e politico.
+
+Questo documento descrive le funzionalità e le regole di gioco stabilite durante la progettazione. Non rappresenta codice già realizzato. I dettagli tecnici non ancora decisi, come la versione precisa di Minecraft o i valori numerici di bilanciamento, dovranno essere definiti durante lo sviluppo e i test.
+
+
+============================================================
+2. CONCETTI DA TENERE SEPARATI
+============================================================
+
+Per evitare confusione, il progetto deve distinguere chiaramente questi concetti:
+
+2.1 INSEDIAMENTO
+
+È un centro abitato fisico nel mondo. Può essere un villaggio, un centro abitato più sviluppato oppure una città. Possiede abitanti, edifici, magazzini, attività economiche e, quando previsto, strutture militari.
+
+2.2 REGNO
+
+È un'entità politica governata da un sovrano. Può comprendere uno o più insediamenti e territori. Un regno possiede economia, esercito, diplomazia, identità culturale, relazioni con gli altri regni e un livello di stabilità.
+
+2.3 TERRITORIO
+
+È l'area geografica controllata da un regno o da un insediamento. Il territorio può includere risorse naturali, rotte commerciali, avamposti e zone contese.
+
+2.4 CULTURA
+
+È l'identità culturale di un insediamento o di un regno. Influenza architettura, strutture, tradizioni, identità visiva e alcuni aspetti economici. Non equivale alla personalità diplomatica del sovrano.
+
+2.5 LIVELLO INIZIALE DEL VILLAGGIO
+
+Indica la categoria del villaggio quando viene generato nel mondo. Non deve essere confuso con la sua importanza politica, con il fatto che sia una capitale o con la sua appartenenza a un impero.
+
+2.6 CAPITALE
+
+È l'insediamento scelto come centro amministrativo del regno. Non è un livello superiore di villaggio e non conferisce automaticamente una diversa categoria urbana.
+
+2.7 STATO POLITICO
+
+Descrive la condizione politica di un insediamento: può essere indipendente, appartenere a un regno oppure essere la capitale del proprio regno. Lo stato politico non dipende dal livello iniziale del villaggio.
+
+Un piccolo villaggio può essere indipendente e governare altri territori. Una città può invece essere un insediamento subordinato a un regno più grande. Non deve esistere una classificazione di "importanza politica" basata sul livello urbano: questa idea è stata scartata.
+
+
+============================================================
+3. GENERAZIONE DEI VILLAGGI E LIVELLI
+============================================================
+
+La mod deve intervenire sulla generazione e sulla struttura dei villaggi di Minecraft. Nel mondo esisteranno cinque categorie complessive, contando il villaggio vanilla come livello 0.
+
+LIVELLO 0 - VILLAGGIO STANDARD
+
+- È il villaggio standard di Minecraft come base.
+- Deve mantenere la riconoscibilità del villaggio vanilla.
+- Viene integrato nel sistema politico ed economico della mod.
+- Deve poter avere un sovrano, una cultura, un'identità, una popolazione organizzata e un'appartenenza politica.
+
+LIVELLO 1 - VILLAGGIO POTENZIATO
+
+- Dimensioni e organizzazione superiori rispetto al villaggio standard.
+- Presenza di una torre difensiva.
+- Presenza di soldati villager.
+- Due golem di ferro.
+- Deve avere una struttura difensiva e un'organizzazione più sviluppata rispetto al livello 0.
+
+LIVELLO 2 - VILLAGGIO FORTIFICATO
+
+- Presenza di quattro torri.
+- Numero di soldati superiore rispetto ai livelli inferiori.
+- Due golem di ferro.
+- Strutture e organizzazione difensiva più importanti.
+
+LIVELLO 3 - VILLAGGIO MURATO
+
+- Presenza di mura difensive.
+- Quattro torri.
+- Tre golem di ferro.
+- Numero elevato di soldati.
+- Deve apparire e funzionare come un insediamento capace di difendersi da attacchi importanti.
+
+LIVELLO 4 - SUPERPOTENZA
+
+- È la categoria di villaggio più potente tra quelle generate.
+- Mura più spesse e imponenti.
+- Quattro golem di ferro.
+- Numero molto elevato di soldati.
+- Deve avere un aspetto e una capacità difensiva nettamente superiori rispetto agli altri livelli.
+
+NOTE SUI LIVELLI
+
+- Il livello 0 è il villaggio vanilla integrato nel nuovo sistema.
+- I livelli da 1 a 4 sono le quattro categorie potenziate previste dal progetto.
+- Le dimensioni possono variare anche tra villaggi dello stesso livello: non devono essere tutti identici.
+- La categoria iniziale non deve essere confusa con il ruolo politico dell'insediamento.
+- La crescita nel tempo deve essere possibile, ma non bisogna inventare una promozione automatica tra livelli senza averne definito le regole. La crescita urbana, la costruzione di edifici e lo sviluppo economico sono sistemi distinti dalla categoria di generazione.
+
+CARATTERISTICHE COMUNI DEI VILLAGGI
+
+Ogni villaggio deve poter avere:
+
+- Un nome generato proceduralmente.
+- Una bandiera personale.
+- Uno stemma o blasone.
+- Una struttura simile a un castello o a una residenza fortificata, adattata al livello e alla cultura.
+- Una sala del trono.
+- Un re villager o sovrano dell'insediamento.
+- Strade che collegano le strutture.
+- Mura e cancelli dove previsti dal livello e dal progetto architettonico; i cancelli devono poter essere controllati dalle guardie.
+- Edifici abitativi e funzionali.
+- Magazzini e attività lavorative.
+- Possibilità di espansione nel tempo, attraverso il sistema di autorizzazione del sovrano.
+
+Il castello deve essere un elemento riconoscibile dei villaggi, ma dimensioni, materiali, stile e complessità devono dipendere dal livello dell'insediamento e dalla sua cultura. La struttura dei villaggi non deve essere una copia identica in ogni bioma.
+
+I villaggi devono poter essere generati in tutti i biomi compatibili con il sistema di generazione della mod. L'architettura, i materiali e gli elementi decorativi devono adattarsi al bioma e alla cultura scelta.
+
+
+============================================================
+4. CULTURE E REGOLE DI CONQUISTA CULTURALE
+============================================================
+
+La cultura è uno dei sistemi centrali del progetto. Deve influenzare l'identità degli insediamenti, la loro architettura, le strutture, le tradizioni e alcuni aspetti della loro specializzazione economica.
+
+La cultura è distinta dalla personalità diplomatica. Per esempio, un regno con cultura nordica può essere pacifico, commerciale, militarista o espansionista: la cultura non determina automaticamente il comportamento diplomatico.
+
+4.1 ASSEGNAZIONE DELLA CULTURA IN BASE AL BIOMA
+
+Quando un villaggio viene generato, la sua cultura iniziale viene scelta in relazione al bioma. La corrispondenza iniziale proposta per il progetto è:
+
+- Pianure: cultura regale.
+- Taiga: cultura nordica.
+- Biomi innevati: cultura nordica.
+- Deserto: cultura desertica.
+- Giungla: cultura tropicale.
+- Savana: cultura tribale.
+- Palude: cultura delle paludi.
+- Badlands: cultura mineraria.
+- Foreste: cultura silvestre.
+- Coste e spiagge: cultura marittima.
+
+Questi nomi definiscono identità culturali di gioco e possono essere rifiniti nella fase di implementazione, senza cambiare la regola fondamentale: il bioma influenza la cultura iniziale del villaggio.
+
+4.2 REGOLA CORRETTA PER LE CONQUISTE DEL GIOCATORE
+
+La cultura dopo una conquista dipende da due elementi:
+
+- Il livello del villaggio conquistato.
+- Il fatto che il giocatore possieda già un proprio insediamento/regno oppure stia conquistando il suo primo villaggio.
+
+VILLAGGI DI LIVELLO 0 E 1
+
+- Se il giocatore conquista un villaggio di livello 0 o 1 come primo insediamento, può scegliere personalmente la cultura da adottare in qualità di nuovo sovrano.
+- Se il giocatore possiede già un regno con una cultura definita e conquista un villaggio di livello 0 o 1, il villaggio adotta la cultura del regno del giocatore.
+- La cultura del regno del giocatore diventa quindi il riferimento culturale per i nuovi insediamenti di livello 0 e 1 conquistati.
+
+VILLAGGI DI LIVELLO 2, 3 E 4 (SUPERPOTENZA)
+
+- Se il giocatore non possiede ancora alcun insediamento e conquista come primo insediamento un villaggio di livello 2, 3 o 4, il villaggio mantiene la propria cultura originaria.
+- In questo caso il giocatore non può cambiarne la cultura liberamente: il regno appena ottenuto conserva l'identità culturale del villaggio conquistato.
+- Se invece il giocatore possiede già un proprio villaggio/regno e conquista un insediamento di livello 2, 3 o 4, quest'ultimo è costretto ad adottare la cultura del regno conquistatore.
+
+La distinzione è intenzionale: un insediamento potente conquistato come prima base del giocatore conserva la propria identità, mentre un insediamento conquistato da un regno già esistente viene assoggettato anche culturalmente al regno conquistatore.
+
+4.3 CONSEGUENZE DELLA CULTURA
+
+La cultura può influenzare:
+
+- Stile architettonico e palette di materiali.
+- Forma delle case, delle strutture pubbliche e delle fortificazioni.
+- Aspetto del castello e della sala del trono.
+- Decorazioni, bandiere e simboli.
+- Tradizioni e identità del regno.
+- Tipi di strutture che si adattano meglio a quell'identità.
+- Alcune inclinazioni o specializzazioni economiche.
+
+La cultura non deve essere confusa con il livello del villaggio, con la sua ricchezza o con la sua importanza politica.
+
+4.4 CONQUISTA E POPOLAZIONE
+
+Quando un insediamento viene conquistato, non deve essere cancellato e ricreato. Mantiene i suoi edifici, i suoi abitanti e la propria organizzazione materiale. La nuova autorità politica può però imporre la cultura del regno conquistatore nei casi stabiliti dalle regole precedenti.
+
+La popolazione può mantenere abitudini e legami con il precedente regno. L'attaccamento alla vecchia appartenenza può influenzare la stabilità, la legittimità percepita e il malcontento dopo l'annessione.
+
+
+============================================================
+5. SOVRANO, CORONA E GOVERNO
+============================================================
+
+Ogni regno o insediamento indipendente deve avere un sovrano. Nei villaggi generati è previsto un Re villager che vive nella struttura regale.
+
+5.1 CORONA E CONQUISTA DEL POTERE
+
+- Il re deve poter essere trovato nel castello o nella residenza regale.
+- Se il giocatore uccide il re, il sovrano lascia cadere la propria corona.
+- Indossando la corona, il giocatore può diventare il re dell'insediamento.
+- La corona rappresenta l'autorità regale e deve essere trasferibile a un altro giocatore.
+- La corona non deve essere soltanto un oggetto decorativo: è collegata al sistema di governo.
+
+5.2 TRONO
+
+- Deve esistere un trono utilizzabile.
+- Il sovrano può sedersi sul trono.
+- Il trono si trova nella sala del trono del castello o della residenza regale.
+
+5.3 CAMBIO DI SOVRANO
+
+Il sistema deve supportare:
+
+- Trasferimento volontario della corona a un altro giocatore.
+- Abdicazione.
+- Successione dinastica.
+- Designazione di un erede.
+- Crisi di successione se il sovrano abdica o muore senza un erede valido.
+- Deposizione del sovrano.
+
+La deposizione non deve distruggere automaticamente il regno: cambia il sovrano, non necessariamente l'entità politica.
+
+5.4 LEGITTIMITÀ E POPOLARITÀ
+
+Sono due valori distinti:
+
+- Popolarità/soddisfazione: indica quanto la popolazione è contenta della situazione del regno.
+- Legittimità: indica quanto il sovrano è considerato il legittimo detentore del potere.
+
+Un re può essere impopolare ma avere una legittimità dinastica alta, oppure essere popolare ma avere una legittimità debole.
+
+5.5 DINASTIE E NOBILTÀ
+
+Il sistema deve prevedere:
+
+- Dinastie regnanti.
+- Eredi e successione.
+- Matrimoni reali.
+- Titoli nobiliari.
+- Possibilità di crisi dinastiche.
+- Opposizione nobiliare.
+
+I matrimoni reali possono contribuire alle relazioni tra casate e regni.
+
+5.6 DEPOSIZIONE E COLPI DI STATO
+
+La deposizione può verificarsi attraverso diversi percorsi:
+
+- Rivolta popolare quando il malcontento è molto elevato.
+- Colpo di stato militare, influenzato dalla fedeltà dei soldati, dalla legittimità del sovrano, dall'influenza del comandante e dalla stabilità del regno.
+- Opposizione nobiliare o dinastica.
+
+La deposizione deve avere conseguenze politiche e può aprire una successione, ma non equivale automaticamente alla distruzione del regno.
+
+5.7 IMPERO E CAPITALE
+
+- Il giocatore può arrivare a diventare imperatore.
+- Quando conquista più insediamenti, può scegliere quale di essi sarà la capitale del proprio regno o impero.
+- La capitale è il centro amministrativo e non rappresenta una categoria urbana superiore.
+- Gli altri insediamenti possono restare città, villaggi o centri abitati subordinati.
+
+Non devono essere aggiunti consiglieri o un sistema di consiglieri del re: questa idea è stata esplicitamente scartata.
+
+
+============================================================
+6. POPOLAZIONE E PROFESSIONI
+============================================================
+
+Gli abitanti devono essere lavoratori con ruoli riconoscibili e collegati all'economia del regno. Le professioni non devono essere soltanto etichette: devono avere una funzione concreta nella produzione e nella gestione dell'insediamento.
+
+PROFESSIONI PREVISTE
+
+- Agricoltori: producono cibo e lavorano i campi.
+- Taglialegna: raccolgono legname.
+- Minatori: estraggono minerali e risorse sotterranee.
+- Fabbri: lavorano metalli e producono equipaggiamento.
+- Muratori: raccolgono, lavorano e preparano materiali da costruzione.
+- Pescatori: procurano pesce.
+- Mercanti: gestiscono gli scambi.
+- Costruttori: realizzano edifici e opere autorizzate.
+- Allevatori: gestiscono animali e risorse di allevamento.
+- Guardie: si occupano della difesa interna e della sicurezza.
+- Soldati: appartengono all'organizzazione militare del regno.
+
+6.1 ASSEGNAZIONE DEL LAVORO: SISTEMA MISTO
+
+Il sistema deve combinare direttive del sovrano e organizzazione autonoma degli abitanti.
+
+Il re può:
+
+- Impostare le priorità dei settori e delle professioni.
+- Indicare il numero desiderato di lavoratori per ogni professione.
+- Definire obiettivi produttivi.
+- Finanziare determinati settori.
+- Aumentare o ridurre la priorità di un'attività.
+
+Le priorità disponibili sono:
+
+- Molto bassa.
+- Normale.
+- Alta.
+- Urgente.
+
+Il numero di lavoratori desiderato è un obiettivo, non un limite rigido. In situazioni di emergenza il sistema può adattarsi e distribuire diversamente la forza lavoro, mantenendo però le direttive del sovrano come riferimento.
+
+Gli abitanti devono organizzare autonomamente il lavoro quotidiano e cercare di rispettare le richieste del re. Il sovrano non deve essere obbligato a controllare singolarmente ogni lavoratore.
+
+6.2 ESPERIENZA E SPECIALIZZAZIONE
+
+Ogni lavoratore può avere:
+
+- Professione.
+- Esperienza.
+- Luogo di lavoro.
+- Salario.
+- Produttività.
+- Stato lavorativo.
+- Specializzazione.
+
+Sono previsti cinque gradi di esperienza:
+
+1. Principiante.
+2. Apprendista.
+3. Qualificato.
+4. Esperto.
+5. Maestro.
+
+L'esperienza e le specializzazioni possono migliorare la produttività. Un lavoratore esperto deve avere valore per il regno: perderlo può rappresentare una perdita economica concreta.
+
+Il sistema deve evitare che gli abitanti cambino professione continuamente. La stabilità nell'assegnazione dei lavori è importante, pur lasciando spazio a cambiamenti quando il regno ne ha bisogno.
+
+6.3 PROPOSTE DEI LAVORATORI
+
+Gli abitanti possono rilevare bisogni e inviare proposte al sovrano, per esempio segnalando la necessità di più campi, legname, materiali o lavoratori. Possono preparare stime e indicare le risorse necessarie.
+
+Queste proposte non autorizzano automaticamente la costruzione o l'espansione. La decisione finale rimane al sovrano.
+
+
+============================================================
+7. RACCOLTA DELLE RISORSE E MAGAZZINI
+============================================================
+
+La raccolta deve essere collegata al mondo fisico quando possibile, ma non deve richiedere il caricamento permanente di aree lontane.
+
+7.1 ATTIVITÀ VICINO AL GIOCATORE
+
+Quando il giocatore si trova vicino a un insediamento e la zona è caricata, i lavoratori devono poter svolgere attività visibili nel mondo:
+
+- I taglialegna lavorano nelle aree boschive vicine.
+- I minatori raccolgono risorse nelle zone minerarie accessibili.
+- Gli agricoltori coltivano e curano i campi.
+- I pescatori svolgono attività di pesca.
+- Gli altri lavoratori usano i luoghi di lavoro e le strutture pertinenti.
+
+L'attività deve essere coerente con le risorse disponibili nella zona e con la professione del lavoratore.
+
+7.2 ATTIVITÀ LONTANO DAL GIOCATORE
+
+Quando un luogo di lavoro è distante o non caricato, la raccolta può essere gestita attraverso spedizioni astratte. Le spedizioni:
+
+- Richiedono tempo per partire, raggiungere l'area e tornare.
+- Restituiscono le risorse raccolte al rientro.
+- Devono rispettare la disponibilità delle risorse.
+- Devono considerare capacità, distanza e tempi di viaggio.
+- Non devono generare risorse illimitate o ignorare la situazione del territorio.
+
+Non bisogna simulare fisicamente ogni singolo lavoratore in chunk non caricati. La simulazione lontana deve essere astratta e coerente con le regole del mondo.
+
+7.3 MAGAZZINI E INVENTARIO
+
+Gli insediamenti devono possedere magazzini centrali e una gestione dell'inventario delle risorse.
+
+Sono previste categorie di deposito come:
+
+- Magazzino principale.
+- Deposito minerario.
+- Deposito agricolo.
+- Deposito militare.
+- Deposito artigianale.
+
+Le categorie possono essere organizzate in strutture separate o in una gestione logica collegata agli edifici appropriati. La cosa fondamentale è che il regno sappia quali risorse possiede, dove si trovano e a quali progetti sono assegnate.
+
+Quando viene autorizzata una costruzione, le risorse necessarie devono poter essere riservate. Se mancano materiali, i lavoratori possono occuparsi di rifornirli secondo le priorità impostate.
+
+L'inventario deve essere persistente e non deve sparire o essere ricreato in modo casuale quando il giocatore lascia l'area o ricarica il mondo.
+
+
+============================================================
+8. ECONOMIA DEL REGNO
+============================================================
+
+Ogni regno deve avere un'economia autonoma e leggibile. Le risorse fisiche raccolte e prodotte devono essere collegate alla gestione economica.
+
+8.1 BILANCIO
+
+Il sistema economico deve tenere traccia di:
+
+- Entrate.
+- Uscite.
+- Salari dei lavoratori.
+- Salari dei soldati.
+- Tasse.
+- Costi delle costruzioni.
+- Costi di finanziamento dei settori.
+- Manutenzione delle mura e delle strutture difensive.
+- Commercio e contratti.
+- Fondi disponibili.
+- Eventuali debiti del regno.
+
+Deve esistere un bilancio periodico e un resoconto delle entrate e delle spese.
+
+8.2 TASSE
+
+Il re può gestire le tasse. Il sistema può distinguere le imposte o le entrate provenienti da professioni e settori differenti, inclusi quelli commerciali e produttivi.
+
+Le tasse troppo alte aumentano il malcontento della popolazione.
+
+8.3 TESORO
+
+Il regno deve avere un tesoro associato alla propria struttura regale, per esempio una tesoreria fisicamente collocata nel castello. La quantità di denaro disponibile deve essere coerente con il bilancio centrale.
+
+8.4 CARENZE E CRISI
+
+La mancanza di risorse deve avere conseguenze reali:
+
+- Una carenza di cibo può portare a una carestia.
+- Una carestia riduce la disponibilità di cibo, la produttività e la soddisfazione della popolazione.
+- Le carenze di materiali possono rallentare o impedire le costruzioni.
+- I salari non pagati riducono la fedeltà e aumentano il malcontento.
+- Un'economia in difficoltà può portare a debiti e crisi più ampie.
+
+La produzione deve essere legata alle risorse disponibili e alla forza lavoro. Non deve esistere una produzione gratuita e senza limiti.
+
+
+============================================================
+9. EDIFICI, COSTRUZIONE E SVILUPPO URBANO
+============================================================
+
+Gli insediamenti devono poter sviluppare una rete di edifici civili, economici, militari e amministrativi.
+
+EDIFICI PREVISTI
+
+- Caserme.
+- Mercati.
+- Magazzini.
+- Fucine.
+- Biblioteche.
+- Ospedali.
+- Municipi o edifici amministrativi.
+- Mura.
+- Torri.
+- Porti.
+- Scuderie.
+- Miniere.
+- Fortezze.
+
+Gli edifici possono avere livelli di potenziamento. Gli aggiornamenti devono richiedere risorse e denaro.
+
+9.1 COSTRUZIONE
+
+La costruzione deve seguire un processo preciso:
+
+1. Il regno rileva un possibile bisogno.
+2. Gli abitanti o il sistema preparano una proposta con costi, materiali e lavoratori richiesti.
+3. La proposta viene sottoposta al sovrano.
+4. Il sovrano accetta oppure rifiuta.
+5. Solo dopo l'autorizzazione vengono riservati i materiali e assegnati i costruttori.
+6. I costruttori iniziano e completano l'opera.
+
+Nessuna espansione edilizia deve iniziare senza il permesso del sovrano.
+
+Questa regola vale anche per i regni controllati dall'IA: in quel caso sarà il sovrano virtuale a prendere autonomamente la decisione, in base alla propria personalità, all'economia e alle necessità del regno.
+
+9.2 SPECIALIZZAZIONE DEGLI INSEDIAMENTI
+
+Il sovrano può assegnare o cambiare la specializzazione di un insediamento. Le specializzazioni previste sono:
+
+- Agricola.
+- Mineraria.
+- Commerciale.
+- Militare.
+
+La specializzazione influenza le priorità di sviluppo e può favorire determinati edifici e attività. Non deve essere un vincolo assoluto: un centro agricolo può comunque avere una caserma, un mercato o altri edifici.
+
+Cambiare specializzazione richiede tempo, lavoratori, risorse e la realizzazione delle strutture necessarie. Non deve essere un cambiamento istantaneo.
+
+9.3 CRESCITA DEGLI INSEDIAMENTI
+
+Gli insediamenti devono poter crescere nel tempo in base a popolazione, economia, spazio e strutture disponibili. Un piccolo villaggio può svilupparsi fino a diventare un centro abitato più grande o una città.
+
+La popolazione e i lavoratori possono rilevare opportunità e proporre un'espansione, ma non possono avviarla senza l'autorizzazione del sovrano.
+
+La crescita di un insediamento non deve assegnargli automaticamente una maggiore importanza politica. Dimensioni urbane, livello iniziale, status politico e ruolo di capitale restano concetti separati.
+
+
+============================================================
+10. CONQUISTA E GESTIONE DEGLI INSEDIAMENTI
+============================================================
+
+Il giocatore deve poter conquistare altri villaggi e integrarli nel proprio regno.
+
+Quando un insediamento viene conquistato:
+
+- Cambia la sua appartenenza politica.
+- Mantiene edifici, abitanti e infrastrutture.
+- Entra nell'organizzazione economica e amministrativa del nuovo regno.
+- Può ricevere nuove direttive su lavoro, tasse, produzione, difesa e specializzazione.
+- La cultura viene gestita secondo le regole specifiche del capitolo 4.
+- La popolazione può conservare legami con il regno precedente, con possibili conseguenze sulla stabilità.
+
+Il sovrano può scegliere un insediamento come capitale quando governa più insediamenti. Gli altri diventano centri subordinati del regno, senza perdere la propria identità urbana o il proprio livello iniziale.
+
+La gestione dei territori conquistati deve essere una parte importante del gioco: conquistare un villaggio non significa soltanto aggiungerlo a un elenco, ma amministrare la sua popolazione, le sue risorse, la sua economia e la sua difesa.
+
+
+============================================================
+11. ESERCITO E SISTEMA MILITARE
+============================================================
+
+Ogni regno deve poter organizzare un esercito. Il sistema militare deve essere più profondo del semplice equipaggiare villager con armi.
+
+11.1 UNITÀ MILITARI
+
+Le unità previste sono:
+
+- Reclute: fanteria di base.
+- Spadaccini: fanteria avanzata.
+- Arcieri: unità a distanza.
+- Cavalieri: unità specializzate a cavallo.
+- Guardie reali: protezione del sovrano.
+- Capitani: comandano gruppi di soldati.
+- Generali: comandano eserciti.
+- Mercenari: combattenti assunti tramite contratti.
+
+11.2 MERCENARI PILLAGER
+
+I Pillager devono poter essere assunti come mercenari. Questa è una caratteristica richiesta esplicitamente.
+
+- Devono poter essere ingaggiati attraverso contratti.
+- Il contratto deve avere una durata e un costo.
+- I mercenari devono essere pagati.
+- Devono avere equipaggiamento e capacità coerenti con il loro ruolo.
+- La loro fedeltà dipende dal pagamento e dagli accordi.
+- Possono essere assunti sia dal giocatore sia dai regni controllati dall'IA.
+- Non devono essere considerati automaticamente fedeli al sovrano come i soldati regolari.
+
+11.3 CASERME E ADDESTRAMENTO
+
+- Le caserme devono avere livelli di sviluppo.
+- I soldati possono allenarsi e acquisire esperienza militare.
+- L'addestramento e l'esperienza devono influenzare l'efficacia delle unità.
+- Il regno deve sostenere i costi dell'esercito e pagare i salari.
+
+11.4 COMANDO E ORGANIZZAZIONE
+
+Il sistema militare deve includere:
+
+- Comandanti con nome e personalità.
+- Capitani e generali con ruoli distinti.
+- Pattuglie.
+- Guardie del re.
+- Torri per arcieri.
+- Avamposti militari.
+- Possibilità di richiamare l'esercito.
+- Possibilità di inviare eserciti lontano dalla capitale.
+- Possibilità per gli eserciti alleati di intervenire autonomamente e inviare rinforzi.
+
+11.5 COMPORTAMENTO DEI SOLDATI
+
+I soldati devono utilizzare un'IA militare vera e propria, diversa dall'IA dei normali abitanti. Devono poter seguire ordini, muoversi in gruppo, mantenere una formazione e adottare tattiche coerenti con il loro ruolo.
+
+Non devono apparire come normali villager che casualmente portano un'arma. Il comportamento di un esercito deve essere coordinato e riconoscibile.
+
+
+============================================================
+12. DIPLOMAZIA E TRATTATI
+============================================================
+
+I regni devono poter intrattenere relazioni diplomatiche tra loro, sia quando sono controllati dall'IA sia quando uno di essi appartiene al giocatore.
+
+12.1 TIPI DI ACCORDO
+
+Sono previsti:
+
+- Trattato commerciale.
+- Alleanza militare.
+- Patto di protezione.
+- Patto di non aggressione.
+- Tributo.
+- Accordo di accesso territoriale.
+- Alleanza completa.
+
+12.2 CONTRATTI COMMERCIALI
+
+I contratti devono essere persistenti e contenere condizioni precise, per esempio:
+
+- Risorsa da consegnare.
+- Quantità.
+- Frequenza delle consegne.
+- Durata.
+- Pagamenti o risorse ricevute in cambio.
+- Condizioni e penalità in caso di mancato rispetto.
+
+Esempio puramente illustrativo: un regno fornisce 10 unità di ferro al giorno e riceve 10 unità di pesce al giorno.
+
+Gli accordi non devono essere soltanto dichiarazioni testuali: devono essere collegati alle risorse, alle consegne e ai pagamenti effettivi.
+
+12.3 COMPORTAMENTO DIPLOMATICO DELL'IA
+
+I regni controllati dall'IA devono poter:
+
+- Proporre trattati.
+- Accettare o rifiutare offerte.
+- Presentare controproposte.
+- Chiedere tributi.
+- Rompere alleanze.
+- Tradire alleati.
+- Creare blocchi diplomatici.
+- Ritrovarsi isolati diplomaticamente.
+
+12.4 REPUTAZIONE E FIDUCIA
+
+La reputazione diplomatica del regno deve influenzare i rapporti con gli altri sovrani. Fiducia, precedenti accordi, personalità e comportamento devono contribuire alle decisioni diplomatiche.
+
+La personalità di un regno è distinta dalla sua cultura.
+
+
+============================================================
+13. GUERRE, OCCUPAZIONI E PACE
+============================================================
+
+I regni devono poter entrare in guerra per ragioni territoriali, politiche o diplomatiche. Le guerre devono poter coinvolgere regni controllati dall'IA, il giocatore e gli alleati.
+
+13.1 DICHIARAZIONE DI GUERRA
+
+- La guerra deve avere una dichiarazione formale.
+- Devono esistere motivazioni o casus belli.
+- I regni devono poter difendere i propri territori.
+- Gli alleati possono partecipare al conflitto.
+- L'IA deve poter iniziare guerre contro altri regni senza l'intervento del giocatore.
+
+13.2 OBIETTIVI E CONSEGUENZE
+
+Durante una guerra devono essere possibili:
+
+- Difesa del territorio.
+- Conquista di insediamenti.
+- Occupazione temporanea.
+- Perdita di territori.
+- Annessione.
+- Trattati di pace.
+- Compensazioni di guerra.
+- Guerra tra regni controllati dall'IA.
+- Intervento degli alleati.
+- Guerre civili.
+
+13.3 CONCLUSIONE DELLA GUERRA
+
+Una guerra può terminare attraverso:
+
+1. Cattura della capitale.
+2. Sconfitta dell'esercito.
+3. Resa del nemico.
+4. Distruzione delle principali strutture militari.
+5. Accordo diplomatico.
+
+La conclusione deve aggiornare i rapporti territoriali, gli accordi e la situazione politica dei regni coinvolti.
+
+13.4 COSTI E STRESS DELLA GUERRA
+
+La guerra comporta costi economici e conseguenze sulla stabilità. Combattere guerre troppo frequentemente aumenta il malcontento della popolazione, indipendentemente dal fatto che il regno vinca o perda.
+
+La frequenza delle guerre è il fattore rilevante: non deve essere applicata una penalità di malcontento semplicemente perché il regno ha perso una singola guerra.
+
+
+============================================================
+14. POPOLAZIONE, MALCONTENTO E STABILITÀ
+============================================================
+
+La popolazione deve reagire alle condizioni reali del regno. Il malcontento non deve essere un valore casuale: deve derivare da cause riconoscibili.
+
+14.1 CAUSE CONFERMATE DI MALCONTENTO
+
+- Tasse troppo alte.
+- Carenza di cibo.
+- Salari non pagati.
+- Troppe guerre o guerre troppo frequenti.
+- Carenze di risorse.
+
+14.2 CONSEGUENZE POSSIBILI
+
+Quando il malcontento cresce, possono verificarsi:
+
+- Proteste.
+- Rallentamento del lavoro.
+- Scioperi.
+- Mercanti che interrompono gli scambi.
+- Diminuzione della fedeltà dei soldati.
+- Abbandono dell'insediamento da parte degli abitanti.
+- Movimenti ribelli.
+- Rivolte.
+- Attacchi della popolazione contro il sovrano.
+- Colpi di stato o deposizione.
+
+Le conseguenze dipendono anche dalla legittimità del sovrano e dalla stabilità politica.
+
+14.3 DISTINZIONE TRA LEGITTIMITÀ E SODDISFAZIONE
+
+La soddisfazione misura quanto la popolazione è contenta delle condizioni di vita e delle scelte del governo. La legittimità misura quanto il sovrano è riconosciuto come autorità legittima. I due valori devono restare distinti.
+
+14.4 CAUSE DI MALCONTENTO ESCLUSE
+
+Non devono essere introdotte come cause autonome di malcontento:
+
+- La semplice perdita di una guerra.
+- La mancata manutenzione delle infrastrutture.
+- Il richiamo frequente dei soldati.
+
+Queste tre cause sono state escluse dalle regole concordate. La frequenza e il costo delle guerre restano invece rilevanti.
+
+
+============================================================
+15. REGNI CONTROLLATI DALL'INTELLIGENZA ARTIFICIALE
+============================================================
+
+Il mondo deve contenere numerosi regni controllati dall'IA e distribuiti in diverse zone della mappa.
+
+Questi regni non devono essere semplici insediamenti statici. Devono vivere e prendere decisioni in autonomia.
+
+15.1 FUNZIONI DEI REGNI IA
+
+Un regno controllato dall'IA deve poter:
+
+- Gestire la propria economia.
+- Assegnare lavoratori e priorità.
+- Raccogliere risorse.
+- Costruire edifici dopo l'autorizzazione del proprio sovrano virtuale.
+- Espandere gli insediamenti.
+- Commerciare.
+- Proporre e accettare trattati.
+- Stringere alleanze.
+- Tradire alleati.
+- Dichiarare guerra.
+- Conquistare altri territori.
+- Perdere territori.
+- Svilupparsi fino a diventare una superpotenza.
+- Attraversare rivolte e guerre civili.
+- Subire crisi economiche o collassi.
+- Cambiare sovrano attraverso successioni o crisi politiche.
+
+15.2 PERSONALITÀ DEI REGNI
+
+Ogni regno può avere una personalità diplomatica e strategica. Le personalità previste sono:
+
+- Pacifica.
+- Espansionista.
+- Commerciale.
+- Militarista.
+- Isolazionista.
+- Opportunista.
+- Ambiziosa.
+- Difensiva.
+
+La personalità influenza le decisioni, ma non determina in modo assoluto ogni azione. Deve essere possibile che un regno pacifico entri in guerra in determinate circostanze o che un regno militarista accetti un trattato quando gli conviene.
+
+La personalità non è la cultura: sono due caratteristiche separate.
+
+15.3 AUTONOMIA E DECISIONI
+
+L'IA deve valutare economia, popolazione, risorse, territorio, esercito, relazioni diplomatiche, stabilità e personalità. Le decisioni non devono essere prese a ogni tick del gioco: devono essere organizzate in intervalli di simulazione, per contenere il costo prestazionale.
+
+
+============================================================
+16. GEOPOLITICA E TERRITORI
+============================================================
+
+Il mondo deve avere una dimensione geografica e politica leggibile.
+
+SISTEMI TERRITORIALI PREVISTI
+
+- Confini visibili sulla mappa.
+- Province.
+- Regioni contese.
+- Zone neutrali.
+- Territori ricchi di risorse.
+- Rotte commerciali.
+- Strade tra regni.
+- Avamposti.
+- Porti.
+- Rotte marittime.
+- Capitali.
+- Città secondarie.
+- Controllo dei territori conquistati.
+
+La distanza deve avere conseguenze reali:
+
+- Gli scambi commerciali richiedono tempo.
+- Le spedizioni di raccolta devono considerare il viaggio.
+- Gli eserciti lontani dalla capitale richiedono logistica e tempo di spostamento.
+- Le rotte e gli accessi territoriali devono influenzare le relazioni e il commercio.
+
+I confini devono aggiornarsi quando un territorio viene conquistato, ceduto o cambia controllo. Le aree contese devono poter rappresentare zone sulle quali più regni hanno interessi o rivendicazioni.
+
+
+============================================================
+17. EVENTI CASUALI E CRONACA DEL MONDO
+============================================================
+
+Il mondo deve poter generare eventi che cambiano la situazione economica, sociale e politica.
+
+EVENTI PREVISTI
+
+- Carestie.
+- Epidemie.
+- Periodi di prosperità.
+- Scoperta di nuovi giacimenti.
+- Incendi.
+- Attacchi di predoni.
+- Immigrazione.
+- Fondazione di nuovi insediamenti.
+- Morte di un sovrano controllato dall'IA.
+- Guerre civili.
+- Crisi commerciali.
+- Rivolte.
+- Matrimoni reali.
+- Cambiamenti importanti nei rapporti tra regni.
+
+Gli eventi devono poter influenzare il mondo in modo coerente. Una carestia, per esempio, deve influenzare disponibilità alimentare, produttività e malcontento. Una scoperta mineraria deve poter aumentare l'interesse economico di un territorio.
+
+17.1 CRONACA GLOBALE
+
+Deve esistere una cronaca del mondo che registri e comunichi gli eventi importanti, per esempio:
+
+- Fondazione di un regno.
+- Elezione o successione di un sovrano.
+- Conquista di una città.
+- Dichiarazione di guerra.
+- Firma di un trattato.
+- Caduta di un regno.
+- Rivolta o guerra civile.
+- Costruzione di una meraviglia.
+
+La cronaca deve aiutare il giocatore a comprendere cosa accade anche nei territori lontani.
+
+
+============================================================
+18. DINASTIE, SPIONAGGIO, RELIGIONI E ALTRI SISTEMI
+============================================================
+
+Oltre ai sistemi principali, sono stati approvati alcuni elementi aggiuntivi che devono poter essere sviluppati come sistemi collegati al mondo.
+
+- Dinastie: casate, successioni ed eredi.
+- Spionaggio: attività di intelligence tra regni.
+- Religioni: identità e appartenenze religiose nel mondo.
+- Cultura: identità culturale degli insediamenti e dei regni.
+- Reputazione: reputazione diplomatica e conseguenze sui rapporti.
+- Matrimoni reali: legami dinastici e politici.
+- Titoli nobiliari: gerarchia e riconoscimento dei nobili.
+- Prigionieri: possibilità di catturare e detenere personaggi importanti o nemici.
+- Mercenari Pillager: unità professionali assoldabili.
+- Tecnologia: ricerca e sblocco di edifici o unità.
+- Meraviglie: grandi opere uniche e prestigiose.
+- Immigrazione: spostamento di popolazione tra insediamenti e regni.
+- Eserciti alleati: possibilità che gli alleati intervengano e inviino truppe.
+
+Questi sistemi devono integrarsi con economia, diplomazia, guerra e stabilità, senza diventare funzionalità isolate prive di conseguenze.
+
+Non è stato approvato un sistema di consiglieri del sovrano. Non va aggiunto.
+
+
+============================================================
+19. TECNOLOGIA E RICERCA
+============================================================
+
+Il regno deve poter sviluppare tecnologie attraverso un sistema di ricerca. La tecnologia serve a sbloccare nuove possibilità di sviluppo.
+
+Le ricerche possono rendere disponibili:
+
+- Nuove strutture.
+- Nuove unità militari.
+- Potenziamenti o miglioramenti di edifici e attività.
+
+Le biblioteche sono tra gli edifici previsti e possono essere collegate al sistema di ricerca. Le specifiche dell'albero tecnologico, i costi e i tempi non sono ancora fissati e dovranno essere progettati in modo coerente con la progressione della mod.
+
+
+============================================================
+20. MERAVIGLIE DEL MONDO
+============================================================
+
+Il mondo può contenere grandi meraviglie costruibili dai regni. Devono essere opere costose, impegnative e prestigiose, diverse dagli edifici ordinari.
+
+MERAVIGLIE PROPOSTE E APPROVATE COME IDEA
+
+- Grande Cattedrale.
+- Colosso del Sovrano.
+- Biblioteca Imperiale.
+- Fortezza Inespugnabile.
+- Grande Porto.
+- Monumento alla Vittoria.
+
+Le meraviglie devono richiedere molte risorse, denaro, tempo e capacità organizzativa. Devono conferire bonus permanenti e prestigio internazionale.
+
+L'idea progettuale è che una meraviglia sia unica nel mondo o comunque non possa essere costruita liberamente da ogni regno contemporaneamente. Il controllo e la costruzione di una meraviglia devono rappresentare un traguardo importante.
+
+Le meraviglie seguono comunque le regole generali della costruzione: anche una grande opera deve essere autorizzata dal sovrano.
+
+
+============================================================
+21. SIMULAZIONE E PRESTAZIONI
+============================================================
+
+La mod deve simulare un mondo molto popolato e dinamico. Per evitare un consumo eccessivo di prestazioni, la simulazione deve essere divisa in tre livelli.
+
+LIVELLO 1 - VICINO AL GIOCATORE
+
+Nelle aree vicine e caricate:
+
+- Esistono le entità reali.
+- I villager lavorano e si muovono nel mondo.
+- Le attività sono visibili.
+- L'IA locale è completa.
+- I soldati e gli altri personaggi possono usare comportamenti e percorsi reali.
+
+LIVELLO 2 - LONTANO DAL GIOCATORE
+
+Per gli insediamenti lontani ma ancora gestiti dalla simulazione:
+
+- Le attività vengono aggiornate in forma semplificata.
+- Produzione, consumi, spostamenti e decisioni vengono calcolati senza simulare ogni singola azione fisica.
+- Le spedizioni possono essere rappresentate attraverso tempi e risultati astratti.
+
+LIVELLO 3 - ZONE NON CARICATE
+
+Per le aree non caricate:
+
+- Economia e politica continuano in modo astratto.
+- I regni possono prendere decisioni e aggiornare le proprie risorse.
+- Le relazioni diplomatiche, le guerre e la situazione degli insediamenti possono evolvere senza mantenere caricati i chunk.
+- Non devono essere generate o mantenute artificialmente enormi quantità di entità reali.
+
+21.1 PRINCIPI TECNICI DI PRESTAZIONE
+
+- Evitare di eseguire ogni decisione economica e diplomatica a ogni tick.
+- Usare aggiornamenti programmati e intervalli per i sistemi che non richiedono reattività immediata.
+- Limitare il numero di entità attive e di calcoli di pathfinding contemporanei.
+- Usare la simulazione astratta per gli insediamenti lontani.
+- Conservare i dati dei regni, delle popolazioni, dei magazzini, dei contratti e delle guerre in modo persistente.
+- Evitare che la crescita del numero di regni renda la partita progressivamente ingiocabile.
+
+L'obiettivo è mantenere un mondo vivo senza trasformare ogni villager in un'entità costantemente simulata a piena potenza anche quando si trova a migliaia di blocchi dal giocatore.
+
+
+============================================================
+22. STRUTTURA TECNICA DELLA MOD (FABRIC)
+============================================================
+
+Fabric è il mod loader scelto per il progetto.
+
+La struttura tecnica dovrà separare i sistemi principali in moduli indipendenti ma collegati. Questa separazione renderà più semplice sviluppare, testare e correggere una mod di queste dimensioni.
+
+SISTEMI LOGICI PRINCIPALI
+
+1. Generazione del mondo e degli insediamenti.
+2. Dati dei villaggi e dei regni.
+3. Popolazione e professioni.
+4. Raccolta, inventario e magazzini.
+5. Economia, tasse e tesoro.
+6. Costruzione ed espansione.
+7. Governo, corona, dinastie e successioni.
+8. Culture e regole di annessione culturale.
+9. Eserciti, unità e comando militare.
+10. Diplomazia e trattati.
+11. Guerre, occupazioni e pace.
+12. Stabilità e malcontento.
+13. IA dei regni.
+14. Territori, confini e rotte.
+15. Eventi e cronaca globale.
+16. Ricerca e tecnologia.
+17. Meraviglie.
+18. Persistenza dei dati e simulazione a distanza.
+19. Interfacce e strumenti di gestione per il giocatore.
+
+22.1 DATI PERSISTENTI
+
+Le informazioni importanti non devono dipendere soltanto dalle entità presenti nel mondo in quel momento. Devono esistere dati persistenti per conservare almeno:
+
+- Identità e nome degli insediamenti.
+- Livello iniziale e cultura.
+- Regno proprietario e stato politico.
+- Sovrano, corona, dinastia ed eredi.
+- Popolazione e professioni.
+- Esperienza e specializzazioni dei lavoratori.
+- Inventario e magazzini.
+- Bilancio e tesoro.
+- Costruzioni autorizzate e in corso.
+- Eserciti e comandanti.
+- Contratti e trattati.
+- Guerre e territori occupati.
+- Relazioni diplomatiche e reputazione.
+- Eventi e cronaca.
+
+22.2 AFFIDABILITÀ DEI DATI
+
+I dati economici e politici devono rimanere coerenti durante salvataggi, caricamenti e spostamenti del giocatore. Una risorsa non deve risultare contemporaneamente nel magazzino e in una spedizione già consumata. Un contratto non deve consegnare risorse che il regno non possiede. Una costruzione non deve spendere due volte gli stessi materiali.
+
+22.3 INTERFACCE DI GESTIONE
+
+La complessità delle meccaniche richiede strumenti chiari per il sovrano. Le interfacce dovranno permettere di consultare e gestire le informazioni già previste dal progetto, tra cui:
+
+- Popolazione e professioni.
+- Priorità e lavoratori desiderati.
+- Risorse e magazzini.
+- Bilancio e tasse.
+- Proposte di costruzione e autorizzazioni.
+- Specializzazione degli insediamenti.
+- Esercito e comandi.
+- Diplomazia e trattati.
+- Territori e guerre.
+- Stabilità e cronaca.
+
+Questo capitolo definisce le informazioni che devono essere gestibili, non impone un particolare stile grafico o una disposizione dell'interfaccia.
+
+
+============================================================
+23. ESEMPI DI COMPORTAMENTO DEL SISTEMA
+============================================================
+
+Gli esempi seguenti servono a verificare che le regole siano interpretate correttamente.
+
+ESEMPIO A - IL GIOCATORE CONQUISTA IL SUO PRIMO VILLAGGIO DI LIVELLO 0
+
+Il giocatore non possiede ancora alcun insediamento. Conquista un villaggio standard di livello 0. In qualità di nuovo sovrano può scegliere la cultura che il villaggio adotterà. Da quel momento la cultura scelta diventa il riferimento culturale del suo regno.
+
+ESEMPIO B - IL GIOCATORE CONQUISTA IL SUO PRIMO VILLAGGIO DI LIVELLO 3
+
+Il giocatore non possiede ancora alcun regno. Conquista un villaggio di livello 3. Il villaggio mantiene la sua cultura originaria. Il giocatore non può cambiarla liberamente: il suo primo regno nasce con l'identità culturale di quell'insediamento.
+
+ESEMPIO C - IL GIOCATORE POSSIEDE GIÀ UN REGNO E CONQUISTA UN VILLAGGIO DI LIVELLO 1
+
+Il regno del giocatore ha già una cultura. Conquistando un villaggio di livello 1, il nuovo insediamento adotta la cultura del regno del giocatore.
+
+ESEMPIO D - IL GIOCATORE POSSIEDE GIÀ UN REGNO E CONQUISTA UNA SUPERPOTENZA
+
+Il giocatore ha già un proprio insediamento e una cultura regnante. Conquista un villaggio di livello 4, Superpotenza. Anche questo insediamento è costretto ad adottare la cultura del regno conquistatore.
+
+ESEMPIO E - UN VILLAGGIO VUOLE COSTRUIRE UN NUOVO MERCATO
+
+Gli abitanti rilevano che il mercato esistente non è sufficiente e preparano una proposta. La proposta indica costi, materiali e lavoratori necessari. Il progetto non parte da solo. Il sovrano deve autorizzarlo. Solo dopo l'autorizzazione vengono assegnati i materiali e i costruttori.
+
+ESEMPIO F - UN REGNO IA VUOLE ESPANDERSI
+
+Il regno controllato dall'IA rileva un bisogno di espansione. Il suo sistema economico prepara una proposta. Il sovrano virtuale valuta risorse, popolazione, priorità, situazione diplomatica e personalità. Se approva, l'espansione inizia. Se rifiuta, non viene costruita.
+
+ESEMPIO G - UN REGNO ATTRAVERSA UNA CARESTIA
+
+La disponibilità di cibo diminuisce. La popolazione riceve meno risorse, la produttività cala e il malcontento cresce. Possono verificarsi proteste, migrazione o rivolte se la situazione peggiora.
+
+ESEMPIO H - UN REGNO VINCE MOLTE GUERRE IN POCO TEMPO
+
+Anche se il regno ottiene vittorie, la frequenza elevata dei conflitti comporta costi e stress. Il malcontento può crescere perché la popolazione è sottoposta a guerre frequenti. La vittoria non annulla automaticamente queste conseguenze.
+
+ESEMPIO I - UN ESERCITO ALLEATO INTERVIENE
+
+Un regno alleato può decidere di inviare truppe in un conflitto sulla base dell'accordo e della propria situazione. L'intervento deve essere rappresentato anche dal punto di vista militare e logistico.
+
+
+============================================================
+24. REGOLE DA NON ALTERARE DURANTE LO SVILUPPO
+============================================================
+
+Questa sezione raccoglie le decisioni che non devono essere cambiate accidentalmente durante l'implementazione.
+
+1. Fabric è il mod loader scelto.
+2. Il villaggio vanilla è il livello 0.
+3. Esistono quattro livelli potenziati: 1, 2, 3 e 4 Superpotenza.
+4. I villaggi possono avere dimensioni diverse anche all'interno dello stesso livello.
+5. I villaggi hanno nomi, bandiere, stemmi e strutture regali.
+6. Le culture iniziali sono collegate ai biomi.
+7. Per i livelli 0 e 1, il giocatore che conquista il suo primo insediamento può scegliere la cultura; se possiede già un regno, questi villaggi adottano la cultura del suo regno.
+8. Per i livelli 2, 3 e 4, se il giocatore li conquista come primo insediamento conservano la propria cultura e non può cambiarla liberamente; se vengono conquistati da un regno già esistente, adottano forzatamente la cultura del regno conquistatore.
+9. La cultura è distinta dalla personalità diplomatica.
+10. Il re è collegato alla corona e al castello; la corona permette di assumere il ruolo di sovrano secondo le regole del gioco.
+11. Il trono deve essere utilizzabile.
+12. Abdicazione, successione, dinastie, eredi, matrimoni reali, nobiltà e deposizione fanno parte del progetto.
+13. Legittimità e soddisfazione popolare sono valori distinti.
+14. Il sovrano controlla le priorità lavorative e il numero desiderato di lavoratori.
+15. Il numero di lavoratori desiderato non è un limite rigido: il sistema può adattarsi alle emergenze.
+16. I lavoratori hanno esperienza e possono specializzarsi.
+17. Le professioni non devono cambiare continuamente senza motivo.
+18. Vicino al giocatore le attività devono essere rappresentate nel mondo; lontano dal giocatore possono essere simulate attraverso spedizioni e calcoli astratti.
+19. Le risorse devono essere conservate in inventari e magazzini persistenti.
+20. Le costruzioni richiedono materiali e denaro.
+21. Ogni espansione deve essere autorizzata dal sovrano. Gli abitanti possono proporla, non approvarla.
+22. La regola dell'autorizzazione vale anche per i regni IA, tramite le decisioni dei loro sovrani virtuali.
+23. Le specializzazioni previste sono agricola, mineraria, commerciale e militare, ma non impediscono la presenza di altri edifici.
+24. Gli insediamenti conquistati mantengono edifici e popolazione.
+25. Il giocatore può scegliere una capitale quando controlla più insediamenti.
+26. La capitale non è un livello urbano né una categoria di importanza politica.
+27. Gli eserciti devono avere una vera IA militare, ruoli, comandanti, formazioni e tattiche.
+28. I Pillager sono mercenari assoldabili tramite contratti.
+29. I trattati devono avere condizioni e conseguenze effettive.
+30. I regni IA possono commerciare, allearsi, tradire, combattere, conquistare, perdere territori e attraversare crisi.
+31. Le guerre hanno costi e il loro ripetersi frequentemente può aumentare il malcontento anche in caso di vittoria.
+32. La semplice sconfitta in guerra non è una causa autonoma di malcontento.
+33. La mancata manutenzione delle infrastrutture non è una causa di malcontento concordata.
+34. Il richiamo frequente dei soldati non è una causa di malcontento concordata.
+35. Il mondo ha confini, province, zone contese, zone neutrali, rotte, porti e avamposti.
+36. Gli eventi casuali influenzano in modo coerente economia e politica.
+37. Dinastie, spionaggio, religioni, reputazione, prigionieri, tecnologia, meraviglie, immigrazione ed eserciti alleati fanno parte delle idee approvate.
+38. Non deve essere aggiunto un sistema di consiglieri del re.
+39. La simulazione deve avere tre livelli: vicino al giocatore, lontano dal giocatore e zone non caricate.
+40. I dati dei regni e delle economie devono sopravvivere a salvataggi, caricamenti e spostamenti del giocatore.
+
+
+============================================================
+25. IDEE ESCLUSE O NON ANCORA DEFINITE
+============================================================
+
+Per non introdurre contenuti non richiesti, è importante distinguere ciò che è stato escluso da ciò che deve ancora essere progettato.
+
+IDEE ESPLICITAMENTE ESCLUSE
+
+- Sistema di consiglieri o consiglieri del re.
+- Sistema di importanza politica determinato dal livello urbano.
+- Malcontento causato automaticamente dalla semplice perdita di una guerra.
+- Malcontento causato dalla mancata manutenzione delle infrastrutture.
+- Malcontento causato dal richiamo frequente dei soldati.
+- Espansione edilizia avviata autonomamente dagli abitanti senza autorizzazione del sovrano.
+
+DETTAGLI ANCORA DA DEFINIRE IN FASE DI PROGETTAZIONE TECNICA
+
+I seguenti elementi non sono stati fissati con valori o regole numeriche definitive e non devono essere inventati come se fossero già stati approvati:
+
+- Versione esatta di Minecraft e versioni delle librerie Fabric.
+- Numero massimo di regni generati in un mondo.
+- Distanze precise tra villaggi e regni.
+- Frequenza esatta degli aggiornamenti economici, diplomatici e politici.
+- Valori numerici di salari, tasse, costi, produzione e tempi di costruzione.
+- Quantità precisa di abitanti e soldati per ogni livello, oltre ai numeri di golem e torri già indicati.
+- Albero tecnologico completo.
+- Regole dettagliate dello spionaggio.
+- Regole dettagliate delle religioni.
+- Valori numerici dei bonus delle meraviglie.
+- Interfaccia grafica definitiva.
+- Formula matematica completa per stabilità, legittimità, malcontento e personalità dell'IA.
+- Regole definitive di migrazione, crescita demografica e fondazione di nuovi insediamenti.
+
+Questi dettagli dovranno essere progettati e testati senza modificare le regole già definite nei capitoli precedenti.
+
+
+============================================================
+26. OBIETTIVO FINALE
+============================================================
+
+Il risultato finale deve essere una mod nella quale il mondo di Minecraft sembri composto da regni veri e autonomi.
+
+Il giocatore deve poter incontrare villaggi di dimensioni e culture differenti, conquistarli, scegliere come governarli e costruire un regno che si sviluppa nel tempo. Deve amministrare lavoratori, risorse, tasse, edifici, eserciti e territori. Deve poter negoziare con altri sovrani, firmare contratti, stringere alleanze, entrare in guerra, conquistare insediamenti e affrontare rivolte o crisi interne.
+
+Nel frattempo, i regni controllati dall'IA devono continuare a vivere: espandersi, commerciare, combattere, cambiare sovrano, diventare potenze o crollare. Il mondo deve produrre una storia propria, registrata nella cronaca globale.
+
+La caratteristica più importante è l'interconnessione dei sistemi. Un regno potente non deve esserlo soltanto perché possiede molti soldati: deve avere popolazione, risorse, produzione, logistica, strutture, stabilità e relazioni diplomatiche adeguate. Una conquista non deve essere soltanto un cambio di proprietario: deve comportare integrazione amministrativa, gestione della popolazione e applicazione delle regole culturali. Una guerra non deve essere soltanto uno scontro tra unità: deve influenzare economia, territori, diplomazia e stabilità.
+
+La mod deve dare la sensazione che il mondo continui a esistere anche quando il giocatore non lo osserva direttamente.
+
+FINE DEL DOCUMENTO

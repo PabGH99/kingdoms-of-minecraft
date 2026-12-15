@@ -1,0 +1,51 @@
+{
+  "sort": 20,
+  "icon": "minecraft:wheat",
+  "purpose": "food",
+  "look": {
+    "shape": "farm",
+    "width": 15,
+    "depth": 11
+  },
+  "suits": [
+    "agricultural"
+  ],
+  "limit": 3,
+  "stages": [
+    {
+      "materials": {
+        "wood": 25,
+        "stone": 5,
+        "tools": 2
+      },
+      "coins": 10,
+      "labour": 3,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:farmer": 4,
+          "kingdoms:breeder": 2
+        }
+      }
+    },
+    {
+      "materials": {
+        "wood": 30,
+        "stone": 20,
+        "tools": 4
+      },
+      "coins": 30,
+      "labour": 4,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:farmer": 6,
+          "kingdoms:breeder": 4
+        },
+        "output": {
+          "kingdoms:farmer": 0.1
+        }
+      }
+    }
+  ]
+}

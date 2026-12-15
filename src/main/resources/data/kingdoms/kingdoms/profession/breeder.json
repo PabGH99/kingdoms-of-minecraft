@@ -1,0 +1,28 @@
+{
+  "sort": 20,
+  "tool": "minecraft:wheat",
+  "outfit": "minecraft:textures/entity/villager/profession/shepherd.png",
+  "work": {
+    "activity": "tend"
+  },
+  "produces": {
+    "food": 6
+  },
+  "wage": 0.08,
+  "share": 0.45,
+  "places": 2,
+  "places_per_level": 2,
+  "suits": [
+    "agricultural"
+  ],
+  "specialties": [
+    {
+      "id": "shepherd",
+      "output": 1.15
+    },
+    {
+      "id": "butcher",
+      "output": 1.12
+    }
+  ]
+}

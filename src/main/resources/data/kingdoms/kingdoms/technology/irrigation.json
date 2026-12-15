@@ -1,0 +1,16 @@
+{
+  "sort": 40,
+  "icon": "minecraft:water_bucket",
+  "branch": "trades",
+  "cost": 110,
+  "coins": 44,
+  "requires": [
+    "kingdoms:crop_rotation"
+  ],
+  "effects": {
+    "output": {
+      "kingdoms:farmer": 0.15
+    },
+    "growth": 0.03
+  }
+}

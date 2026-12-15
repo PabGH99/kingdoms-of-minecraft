@@ -1,0 +1,106 @@
+{
+  "sort": 80,
+  "castle": "sylvan",
+  "trait": {
+    "learning": 0.5
+  },
+  "yields": {
+    "wood": 1.4,
+    "stone": 0.8
+  },
+  "houses": {
+    "wood": "birch",
+    "stone": "mossy_cobblestone",
+    "swaps": {
+      "oak_stairs": "dark_oak_stairs",
+      "oak_slab": "dark_oak_slab"
+    }
+  },
+  "colors": [
+    "green",
+    "brown",
+    "lime"
+  ],
+  "faith": "kingdoms:root",
+  "names": {
+    "start": [
+      "Sil",
+      "Ael",
+      "Lor",
+      "Fae",
+      "Ny",
+      "Thal",
+      "Elan",
+      "Ver",
+      "Bos"
+    ],
+    "middle": [
+      "a",
+      "e",
+      "i",
+      "we",
+      "ri"
+    ],
+    "end": [
+      "lien",
+      "dell",
+      "vara",
+      "mir",
+      "thil",
+      "fronda",
+      "selva",
+      "dris"
+    ],
+    "people": [
+      "Faelar",
+      "Sylvara",
+      "Thalion",
+      "Elowen",
+      "Aerin",
+      "Lireth",
+      "Caladwen",
+      "Rowan",
+      "Ilaria",
+      "Oberon"
+    ],
+    "dynasties": [
+      "Fogliargento",
+      "Rovereto",
+      "Ombraverde",
+      "Alboreto",
+      "Biancospino"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "mossy_stone_bricks",
+      "mossy_cobblestone"
+    ],
+    "wall": [
+      "birch_planks",
+      "stripped_birch_wood"
+    ],
+    "rampart": [
+      "mossy_stone_bricks",
+      "stone_bricks",
+      "mossy_cobblestone"
+    ],
+    "road": [
+      "dirt_path",
+      "moss_block",
+      "podzol"
+    ],
+    "trim": "stripped_birch_log",
+    "pillar": "dark_oak_log",
+    "floor": "birch_planks",
+    "inlay": "moss_block",
+    "roof_block": "dark_oak_planks",
+    "roof_stairs": "dark_oak_stairs",
+    "roof_slab": "dark_oak_slab",
+    "stone": "mossy_stone_brick",
+    "wood": "birch",
+    "glass": "lime_stained_glass_pane",
+    "light": "lantern",
+    "roof": "gable"
+  }
+}

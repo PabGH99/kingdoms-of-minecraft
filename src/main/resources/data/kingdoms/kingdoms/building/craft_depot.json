@@ -1,0 +1,91 @@
+{
+  "sort": 50,
+  "icon": "minecraft:barrel",
+  "purpose": "storage",
+  "look": {
+    "shape": "hall",
+    "width": 9,
+    "depth": 11,
+    "storeys": 1,
+    "banners": false,
+    "furnishing": [
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "wood"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "wood"
+        }
+      },
+      "minecraft:crafting_table",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "tools"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "wood"
+        }
+      },
+      "minecraft:barrel",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "wood"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "tools"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "wood"
+        }
+      }
+    ]
+  },
+  "limit": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 25
+      },
+      "coins": 15,
+      "labour": 4,
+      "hands": 3,
+      "effects": {
+        "storage": {
+          "wood": 300,
+          "tools": 100
+        }
+      }
+    },
+    {
+      "materials": {
+        "wood": 50,
+        "stone": 40
+      },
+      "coins": 40,
+      "labour": 5,
+      "hands": 3,
+      "effects": {
+        "storage": {
+          "wood": 700,
+          "tools": 250
+        }
+      }
+    }
+  ]
+}

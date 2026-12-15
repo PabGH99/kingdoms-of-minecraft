@@ -1,0 +1,13 @@
+{
+  "sort": 330,
+  "icon": "minecraft:chest_minecart",
+  "branch": "war",
+  "cost": 110,
+  "coins": 44,
+  "requires": [
+    "kingdoms:drill"
+  ],
+  "effects": {
+    "rations": 3
+  }
+}

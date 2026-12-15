@@ -1,0 +1,51 @@
+{
+  "sort": 104,
+  "icon": "minecraft:saddle",
+  "purpose": "defence",
+  "look": {
+    "shape": "stables",
+    "width": 15,
+    "depth": 13
+  },
+  "suits": [
+    "military",
+    "agricultural"
+  ],
+  "min_level": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 20,
+        "iron": 5
+      },
+      "coins": 30,
+      "labour": 6,
+      "hands": 3,
+      "effects": {
+        "stables": 3,
+        "places": {
+          "kingdoms:breeder": 1
+        }
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 80,
+        "stone": 40,
+        "iron": 12
+      },
+      "coins": 80,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "stables": 6,
+        "places": {
+          "kingdoms:breeder": 2
+        }
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

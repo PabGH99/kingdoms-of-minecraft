@@ -1,0 +1,16 @@
+{
+  "sort": 50,
+  "icon": "minecraft:blast_furnace",
+  "branch": "trades",
+  "cost": 130,
+  "coins": 52,
+  "requires": [
+    "kingdoms:mining_techniques"
+  ],
+  "effects": {
+    "output": {
+      "kingdoms:smith": 0.25,
+      "kingdoms:miner": 0.1
+    }
+  }
+}

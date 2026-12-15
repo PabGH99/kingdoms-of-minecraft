@@ -1,0 +1,76 @@
+{
+  "sort": 101,
+  "icon": "minecraft:stone_bricks",
+  "purpose": "defence",
+  "look": {
+    "shape": "hall",
+    "width": 11,
+    "depth": 11,
+    "storeys": 2,
+    "banners": true,
+    "furnishing": [
+      "minecraft:red_bed",
+      "minecraft:red_bed",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      "minecraft:barrel",
+      "minecraft:grindstone",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "iron"
+        }
+      },
+      "minecraft:fletching_table",
+      "minecraft:chest",
+      "minecraft:target"
+    ]
+  },
+  "suits": [
+    "military"
+  ],
+  "limit": 1,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 160,
+        "iron": 25
+      },
+      "coins": 60,
+      "labour": 12,
+      "hands": 4,
+      "effects": {
+        "garrison": 4,
+        "defence": 0.4,
+        "storage": {
+          "food": 150
+        }
+      },
+      "upkeep": 1.6
+    },
+    {
+      "materials": {
+        "wood": 80,
+        "stone": 220,
+        "iron": 45
+      },
+      "coins": 160,
+      "labour": 15,
+      "hands": 4,
+      "effects": {
+        "garrison": 8,
+        "defence": 0.8,
+        "storage": {
+          "food": 300
+        }
+      },
+      "upkeep": 2.8
+    }
+  ]
+}

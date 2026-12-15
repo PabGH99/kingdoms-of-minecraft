@@ -1,0 +1,27 @@
+{
+  "sort": 50,
+  "icon": "minecraft:golden_helmet",
+  "texture": "kingdoms:textures/entity/soldier/royal_guard.png",
+  "role": "guard",
+  "health": 36,
+  "damage": 3.5,
+  "gear": {
+    "mainhand": "minecraft:iron_axe",
+    "offhand": "minecraft:shield"
+  },
+  "coins": 30,
+  "kit": {
+    "iron": 12,
+    "tools": 4
+  },
+  "days": 6,
+  "drill": 1.0,
+  "wage": 2.0,
+  "capital": true,
+  "limit": 6,
+  "share": 1.5,
+  "min_level": 2,
+  "from": [
+    "kingdoms:swordsman"
+  ]
+}

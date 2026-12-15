@@ -1,0 +1,14 @@
+{
+  "sort": 220,
+  "icon": "minecraft:gold_nugget",
+  "branch": "society",
+  "cost": 100,
+  "coins": 40,
+  "requires": [
+    "kingdoms:writing"
+  ],
+  "common": 4,
+  "effects": {
+    "taxes": 0.06
+  }
+}

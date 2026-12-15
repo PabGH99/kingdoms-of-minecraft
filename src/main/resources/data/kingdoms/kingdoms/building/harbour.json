@@ -1,0 +1,55 @@
+{
+  "sort": 85,
+  "icon": "minecraft:oak_chest_boat",
+  "purpose": "trade",
+  "look": {
+    "shape": "harbour",
+    "width": 11,
+    "depth": 19
+  },
+  "suits": [
+    "commercial"
+  ],
+  "coastal": true,
+  "limit": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 90,
+        "stone": 50,
+        "iron": 5
+      },
+      "coins": 35,
+      "labour": 7,
+      "hands": 3,
+      "effects": {
+        "harbour": 1,
+        "trade": 0.1,
+        "places": {
+          "kingdoms:merchant": 1,
+          "kingdoms:fisher": 2
+        }
+      },
+      "upkeep": 1.0
+    },
+    {
+      "materials": {
+        "wood": 130,
+        "stone": 80,
+        "iron": 12
+      },
+      "coins": 100,
+      "labour": 10,
+      "hands": 3,
+      "effects": {
+        "harbour": 2,
+        "trade": 0.2,
+        "places": {
+          "kingdoms:merchant": 2,
+          "kingdoms:fisher": 4
+        }
+      },
+      "upkeep": 2.0
+    }
+  ]
+}

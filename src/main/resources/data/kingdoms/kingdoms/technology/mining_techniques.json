@@ -1,0 +1,14 @@
+{
+  "sort": 30,
+  "icon": "minecraft:iron_pickaxe",
+  "branch": "trades",
+  "cost": 45,
+  "coins": 18,
+  "common": 3,
+  "effects": {
+    "output": {
+      "kingdoms:miner": 0.15,
+      "kingdoms:mason": 0.15
+    }
+  }
+}

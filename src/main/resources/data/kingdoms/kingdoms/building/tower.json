@@ -1,0 +1,45 @@
+{
+  "sort": 100,
+  "icon": "minecraft:bow",
+  "purpose": "defence",
+  "look": {
+    "shape": "tower"
+  },
+  "suits": [
+    "military"
+  ],
+  "limit": 2,
+  "limit_per_level": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 20,
+        "stone": 80,
+        "iron": 5
+      },
+      "coins": 30,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "garrison": 2,
+        "defence": 0.15
+      },
+      "upkeep": 0.4
+    },
+    {
+      "materials": {
+        "wood": 25,
+        "stone": 90,
+        "iron": 10
+      },
+      "coins": 70,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "garrison": 3,
+        "defence": 0.25
+      },
+      "upkeep": 0.6
+    }
+  ]
+}

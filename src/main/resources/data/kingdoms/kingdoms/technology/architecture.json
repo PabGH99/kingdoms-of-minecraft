@@ -1,0 +1,13 @@
+{
+  "sort": 120,
+  "icon": "minecraft:scaffolding",
+  "branch": "building",
+  "cost": 130,
+  "coins": 52,
+  "requires": [
+    "kingdoms:masonry"
+  ],
+  "effects": {
+    "sites": 1
+  }
+}

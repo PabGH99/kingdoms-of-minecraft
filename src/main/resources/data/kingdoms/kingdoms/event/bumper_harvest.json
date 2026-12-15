@@ -1,0 +1,18 @@
+{
+  "sort": 120,
+  "icon": "minecraft:hay_block",
+  "good": true,
+  "weight": 9,
+  "days": 4,
+  "spread": 3,
+  "mood": 3,
+  "stock": {
+    "food": 0.15
+  },
+  "effects": {
+    "output": {
+      "kingdoms:farmer": 0.4,
+      "kingdoms:breeder": 0.15
+    }
+  }
+}

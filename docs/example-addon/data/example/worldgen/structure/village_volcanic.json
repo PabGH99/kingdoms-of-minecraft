@@ -1,0 +1,9 @@
+{
+  "type": "kingdoms:village",
+  "culture": "example:volcanic",
+  "biomes": "#example:has_structure/village_volcanic",
+  "spawn_overrides": {},
+  "start_pool": "minecraft:village/plains/town_centers",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

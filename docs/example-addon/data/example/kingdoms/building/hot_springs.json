@@ -1,0 +1,28 @@
+{
+  "sort": 500,
+  "icon": "minecraft:cauldron",
+  "purpose": "welfare",
+  "look": {
+    "shape": "hall",
+    "width": 11,
+    "depth": 9
+  },
+  "min_level": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 30,
+        "stone": 60,
+        "tools": 2
+      },
+      "coins": 40,
+      "labour": 12,
+      "hands": 3,
+      "effects": {
+        "comfort": 4,
+        "growth": 0.03
+      },
+      "upkeep": 1
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "sort": 100,
+  "trait": {
+    "infantry": 0.05,
+    "learning": 0.25
+  },
+  "yields": {
+    "iron": 1.3,
+    "stone": 1.3,
+    "food": 1.05,
+    "wood": 0.7
+  },
+  "miners": true,
+  "colors": [
+    "black",
+    "orange",
+    "red"
+  ],
+  "faith": "example:ash",
+  "names": {
+    "start": [
+      "Vul",
+      "Et",
+      "Ig",
+      "Cal",
+      "Mag",
+      "Stro",
+      "Pir"
+    ],
+    "middle": [
+      "ca",
+      "na",
+      "ne",
+      "do",
+      "ra"
+    ],
+    "end": [
+      "ria",
+      "cenere",
+      "brace",
+      "monte",
+      "fumo",
+      "lava"
+    ],
+    "people": [
+      "Ignazio",
+      "Brasia",
+      "Etno",
+      "Cinerea",
+      "Vulcano",
+      "Fiamma",
+      "Tefra",
+      "Basalto"
+    ],
+    "dynasties": [
+      "Pietranera",
+      "Focoantico",
+      "Dellacenere",
+      "Montefumo"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "polished_blackstone",
+      "blackstone"
+    ],
+    "wall": [
+      "polished_blackstone_bricks",
+      "cracked_polished_blackstone_bricks"
+    ],
+    "rampart": [
+      "blackstone",
+      "polished_blackstone_bricks",
+      "basalt"
+    ],
+    "road": [
+      "gravel",
+      "blackstone",
+      "tuff"
+    ],
+    "trim": "chiseled_polished_blackstone",
+    "pillar": "polished_basalt",
+    "floor": "smooth_basalt",
+    "inlay": "magma_block",
+    "roof_block": "nether_bricks",
+    "roof_stairs": "nether_brick_stairs",
+    "roof_slab": "nether_brick_slab",
+    "stone": "polished_blackstone_brick",
+    "wood": "crimson",
+    "glass": "orange_stained_glass_pane",
+    "light": "soul_lantern",
+    "roof": "steep"
+  },
+  "houses": {
+    "stone": "blackstone",
+    "swaps": {
+      "white_terracotta": "smooth_basalt",
+      "oak_stairs": "nether_brick_stairs",
+      "oak_slab": "nether_brick_slab"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sort": 140,
+  "icon": "minecraft:raw_gold",
+  "good": true,
+  "weight": 6,
+  "mood": 4,
+  "action": "deposit"
+}

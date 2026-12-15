@@ -1,0 +1,22 @@
+{
+  "sort": 20,
+  "icon": "minecraft:iron_sword",
+  "texture": "kingdoms:textures/entity/soldier/swordsman.png",
+  "role": "infantry",
+  "health": 26,
+  "damage": 2,
+  "gear": {
+    "mainhand": "minecraft:iron_sword"
+  },
+  "coins": 5,
+  "kit": {
+    "iron": 4,
+    "tools": 1
+  },
+  "days": 3,
+  "wage": 1.0,
+  "share": 3,
+  "from": [
+    "kingdoms:recruit"
+  ]
+}

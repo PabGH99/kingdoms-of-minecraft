@@ -1,0 +1,33 @@
+{
+  "sort": 30,
+  "tool": "minecraft:fishing_rod",
+  "outfit": "minecraft:textures/entity/villager/profession/fisherman.png",
+  "work": {
+    "activity": "fish"
+  },
+  "produces": {
+    "food": 6
+  },
+  "wage": 0.08,
+  "share": 0.45,
+  "suits": [
+    "agricultural"
+  ],
+  "source": {
+    "biomes": "#kingdoms:rich_in/fish",
+    "richness": 700,
+    "everywhere": 0.06,
+    "regrowth": 0.07
+  },
+  "specialties": [
+    {
+      "id": "netmaker",
+      "output": 1.2
+    },
+    {
+      "id": "sailor",
+      "output": 1.05,
+      "travel": 0.6
+    }
+  ]
+}

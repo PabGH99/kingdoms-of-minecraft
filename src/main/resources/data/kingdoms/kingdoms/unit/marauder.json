@@ -1,0 +1,14 @@
+{
+  "sort": 120,
+  "icon": "minecraft:iron_axe",
+  "texture": "kingdoms:textures/entity/soldier/marauder.png",
+  "role": "infantry",
+  "health": 32,
+  "damage": 2.5,
+  "gear": {
+    "mainhand": "minecraft:iron_axe"
+  },
+  "hired": true,
+  "livery": false,
+  "wage": 2.0
+}

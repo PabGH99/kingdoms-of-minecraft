@@ -1,0 +1,108 @@
+{
+  "sort": 60,
+  "castle": "swamp",
+  "trait": {
+    "poison": 5
+  },
+  "yields": {
+    "wood": 1.2,
+    "food": 1.1,
+    "stone": 0.9,
+    "iron": 0.9
+  },
+  "houses": {
+    "wood": "mangrove",
+    "stone": "mud_bricks",
+    "stone_family": "mud_brick",
+    "swaps": {
+      "white_terracotta": "packed_mud"
+    }
+  },
+  "colors": [
+    "green",
+    "purple",
+    "brown"
+  ],
+  "faith": "kingdoms:moon",
+  "names": {
+    "start": [
+      "Mor",
+      "Bra",
+      "Fang",
+      "Lim",
+      "Tor",
+      "Mel",
+      "Nev",
+      "Cro",
+      "Slu"
+    ],
+    "middle": [
+      "a",
+      "o",
+      "gue",
+      "ma",
+      "bo"
+    ],
+    "end": [
+      "morta",
+      "stagno",
+      "fen",
+      "marsh",
+      "nera",
+      "gora",
+      "mire",
+      "bruma"
+    ],
+    "people": [
+      "Morwen",
+      "Bogdan",
+      "Nerissa",
+      "Oswin",
+      "Lilith",
+      "Garrick",
+      "Hesper",
+      "Dorran",
+      "Maeve",
+      "Corvin"
+    ],
+    "dynasties": [
+      "Acquanera",
+      "Vischio",
+      "Fosca",
+      "Torbiera",
+      "Ranocchi"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "mossy_cobblestone",
+      "mud_bricks"
+    ],
+    "wall": [
+      "mud_bricks",
+      "packed_mud"
+    ],
+    "rampart": [
+      "mossy_cobblestone",
+      "mud_bricks",
+      "mossy_stone_bricks"
+    ],
+    "road": [
+      "packed_mud",
+      "muddy_mangrove_roots",
+      "coarse_dirt"
+    ],
+    "trim": "stripped_mangrove_log",
+    "pillar": "mangrove_log",
+    "floor": "mangrove_planks",
+    "inlay": "polished_tuff",
+    "roof_block": "mangrove_planks",
+    "roof_stairs": "mangrove_stairs",
+    "roof_slab": "mangrove_slab",
+    "stone": "mud_brick",
+    "wood": "mangrove",
+    "glass": "brown_stained_glass_pane",
+    "light": "soul_lantern",
+    "roof": "steep"
+  }
+}

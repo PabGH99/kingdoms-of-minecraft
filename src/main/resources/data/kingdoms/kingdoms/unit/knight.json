@@ -1,0 +1,31 @@
+{
+  "sort": 45,
+  "icon": "minecraft:golden_horse_armor",
+  "texture": "kingdoms:textures/entity/soldier/knight.png",
+  "role": "cavalry",
+  "health": 38,
+  "damage": 4,
+  "gear": {
+    "mainhand": "minecraft:iron_sword",
+    "offhand": "minecraft:shield",
+    "body": "minecraft:golden_horse_armor"
+  },
+  "mounted": true,
+  "pace": 1.35,
+  "coins": 40,
+  "kit": {
+    "food": 20,
+    "iron": 16,
+    "tools": 4
+  },
+  "days": 6,
+  "drill": 1.0,
+  "wage": 2.4,
+  "limit": 8,
+  "share": 0.8,
+  "min_level": 2,
+  "technology": "kingdoms:horsemanship",
+  "from": [
+    "kingdoms:cavalry"
+  ]
+}

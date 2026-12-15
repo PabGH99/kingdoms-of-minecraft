@@ -1,0 +1,9 @@
+{
+  "type": "kingdoms:village",
+  "biomes": "#kingdoms:has_structure/village_swamp",
+  "culture": "swamp",
+  "spawn_overrides": {},
+  "start_pool": "minecraft:village/plains/town_centers",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

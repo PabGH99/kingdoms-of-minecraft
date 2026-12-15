@@ -1,0 +1,102 @@
+{
+  "sort": 30,
+  "castle": "desert",
+  "trait": {
+    "thrift": 0.7,
+    "voyage": 1.15
+  },
+  "yields": {
+    "stone": 1.3,
+    "wood": 0.5,
+    "food": 0.9
+  },
+  "miners": true,
+  "colors": [
+    "cyan",
+    "red",
+    "brown"
+  ],
+  "faith": "kingdoms:sun",
+  "names": {
+    "start": [
+      "Qas",
+      "Zah",
+      "Al-",
+      "Sahr",
+      "Mir",
+      "Taz",
+      "Jeb",
+      "Ras",
+      "Nur"
+    ],
+    "middle": [
+      "ar",
+      "i",
+      "a",
+      "em",
+      "ou"
+    ],
+    "end": [
+      "rah",
+      "zim",
+      "bad",
+      "dun",
+      "hara",
+      "met",
+      "sira",
+      "qand"
+    ],
+    "people": [
+      "Samir",
+      "Zahra",
+      "Tariq",
+      "Layla",
+      "Idris",
+      "Amina",
+      "Khalid",
+      "Nadira",
+      "Yusuf",
+      "Soraya"
+    ],
+    "dynasties": [
+      "al-Zahir",
+      "al-Nasir",
+      "ibn Qasr",
+      "al-Rimal",
+      "al-Shams",
+      "ibn Mirza"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "sandstone",
+      "cut_sandstone"
+    ],
+    "wall": [
+      "smooth_sandstone",
+      "cut_sandstone"
+    ],
+    "rampart": [
+      "sandstone",
+      "cut_sandstone",
+      "smooth_sandstone"
+    ],
+    "road": [
+      "smooth_sandstone",
+      "sand",
+      "sandstone"
+    ],
+    "trim": "chiseled_sandstone",
+    "pillar": "cut_sandstone",
+    "floor": "cut_sandstone",
+    "inlay": "blue_glazed_terracotta",
+    "roof_block": "waxed_oxidized_cut_copper",
+    "roof_stairs": "smooth_sandstone_stairs",
+    "roof_slab": "smooth_sandstone_slab",
+    "stone": "sandstone",
+    "wood": "acacia",
+    "glass": "orange_stained_glass_pane",
+    "light": "lantern",
+    "roof": "flat"
+  }
+}

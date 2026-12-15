@@ -1,0 +1,53 @@
+{
+  "sort": 110,
+  "icon": "minecraft:bookshelf",
+  "purpose": "learning",
+  "look": {
+    "shape": "hall",
+    "width": 11,
+    "depth": 11,
+    "storeys": 1,
+    "banners": false,
+    "furnishing": [
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:lectern",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:cartography_table",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf"
+    ]
+  },
+  "min_level": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 20
+      },
+      "coins": 30,
+      "labour": 6,
+      "hands": 3,
+      "effects": {
+        "learning": 0.5
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 90,
+        "stone": 40
+      },
+      "coins": 90,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "learning": 1.0
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

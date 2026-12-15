@@ -1,0 +1,87 @@
+{
+  "sort": 30,
+  "icon": "minecraft:hay_block",
+  "purpose": "storage",
+  "look": {
+    "shape": "hall",
+    "width": 9,
+    "depth": 11,
+    "storeys": 1,
+    "banners": false,
+    "furnishing": [
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      "minecraft:barrel",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      "minecraft:composter",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      "minecraft:barrel",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      }
+    ]
+  },
+  "suits": [
+    "agricultural"
+  ],
+  "limit": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 15
+      },
+      "coins": 15,
+      "labour": 4,
+      "hands": 3,
+      "effects": {
+        "storage": {
+          "food": 400
+        }
+      }
+    },
+    {
+      "materials": {
+        "wood": 50,
+        "stone": 30
+      },
+      "coins": 40,
+      "labour": 5,
+      "hands": 3,
+      "effects": {
+        "storage": {
+          "food": 900
+        }
+      }
+    }
+  ]
+}

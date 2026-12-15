@@ -1,0 +1,28 @@
+{
+  "sort": 110,
+  "icon": "minecraft:emerald",
+  "good": true,
+  "weight": 9,
+  "days": 6,
+  "spread": 4,
+  "mood": 5,
+  "when": {
+    "min_mood": 60
+  },
+  "effects": {
+    "output": {
+      "kingdoms:farmer": 0.15,
+      "kingdoms:breeder": 0.15,
+      "kingdoms:fisher": 0.15,
+      "kingdoms:lumberjack": 0.15,
+      "kingdoms:miner": 0.15,
+      "kingdoms:mason": 0.15,
+      "kingdoms:smith": 0.15,
+      "kingdoms:merchant": 0.15,
+      "kingdoms:builder": 0.15
+    },
+    "trade": 0.2,
+    "growth": 0.1,
+    "comfort": 3
+  }
+}

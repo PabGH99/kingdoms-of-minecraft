@@ -1,0 +1,30 @@
+{
+  "sort": 40,
+  "tool": "minecraft:iron_axe",
+  "outfit": "minecraft:textures/entity/villager/profession/fletcher.png",
+  "work": {
+    "activity": "fell"
+  },
+  "produces": {
+    "wood": 6
+  },
+  "wage": 0.1,
+  "share": 0.22,
+  "source": {
+    "biomes": "#kingdoms:rich_in/wood",
+    "richness": 900,
+    "everywhere": 0.12,
+    "regrowth": 0.03
+  },
+  "specialties": [
+    {
+      "id": "feller",
+      "output": 1.2
+    },
+    {
+      "id": "ranger",
+      "output": 1.05,
+      "travel": 0.6
+    }
+  ]
+}

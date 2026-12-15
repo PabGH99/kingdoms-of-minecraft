@@ -1,0 +1,28 @@
+{
+  "sort": 10,
+  "icon": "minecraft:dead_bush",
+  "good": false,
+  "weight": 10,
+  "days": 5,
+  "spread": 4,
+  "mood": -5,
+  "stock": {
+    "food": -0.3
+  },
+  "effects": {
+    "output": {
+      "kingdoms:farmer": -0.5,
+      "kingdoms:breeder": -0.35,
+      "kingdoms:fisher": -0.2
+    },
+    "comfort": -4
+  },
+  "eased_by": [
+    "kingdoms:crop_rotation",
+    "kingdoms:irrigation",
+    "kingdoms:granary"
+  ],
+  "remedy": {
+    "coins": 25
+  }
+}

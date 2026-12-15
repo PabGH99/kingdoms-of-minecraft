@@ -1,0 +1,89 @@
+{
+  "sort": 106,
+  "icon": "minecraft:shield",
+  "purpose": "defence",
+  "look": {
+    "shape": "hall",
+    "width": 9,
+    "depth": 11,
+    "storeys": 1,
+    "banners": true,
+    "furnishing": [
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "iron"
+        }
+      },
+      "minecraft:barrel",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      },
+      "minecraft:grindstone",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "tools"
+        }
+      },
+      "minecraft:barrel",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "iron"
+        }
+      },
+      "minecraft:smithing_table",
+      {
+        "Name": "kingdoms:goods",
+        "Properties": {
+          "kind": "food"
+        }
+      }
+    ]
+  },
+  "suits": [
+    "military"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 35,
+        "stone": 45,
+        "iron": 10
+      },
+      "coins": 25,
+      "labour": 5,
+      "hands": 3,
+      "effects": {
+        "rations": 3,
+        "storage": {
+          "iron": 100,
+          "tools": 60
+        }
+      },
+      "upkeep": 0.6
+    },
+    {
+      "materials": {
+        "wood": 50,
+        "stone": 70,
+        "iron": 20
+      },
+      "coins": 70,
+      "labour": 7,
+      "hands": 3,
+      "effects": {
+        "rations": 7,
+        "storage": {
+          "iron": 250,
+          "tools": 150
+        }
+      },
+      "upkeep": 1.2
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sort": 20,
+  "icon": "minecraft:fermented_spider_eye",
+  "good": false,
+  "weight": 8,
+  "days": 5,
+  "spread": 5,
+  "mood": -6,
+  "people": -0.08,
+  "when": {
+    "min_population": 16
+  },
+  "contagion": 0.08,
+  "effects": {
+    "output": {
+      "kingdoms:farmer": -0.25,
+      "kingdoms:breeder": -0.25,
+      "kingdoms:fisher": -0.25,
+      "kingdoms:lumberjack": -0.25,
+      "kingdoms:miner": -0.25,
+      "kingdoms:mason": -0.25,
+      "kingdoms:smith": -0.25,
+      "kingdoms:merchant": -0.25,
+      "kingdoms:builder": -0.25
+    },
+    "growth": -0.2,
+    "comfort": -5
+  },
+  "eased_by": [
+    "kingdoms:medicine",
+    "kingdoms:hospital",
+    "kingdoms:baths"
+  ],
+  "remedy": {
+    "coins": 20,
+    "materials": {
+      "food": 25
+    }
+  }
+}

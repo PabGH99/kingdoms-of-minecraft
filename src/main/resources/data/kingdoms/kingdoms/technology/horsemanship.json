@@ -1,0 +1,16 @@
+{
+  "sort": 320,
+  "icon": "minecraft:saddle",
+  "branch": "war",
+  "cost": 100,
+  "coins": 40,
+  "requires": [
+    "kingdoms:drill"
+  ],
+  "effects": {
+    "stables": 2,
+    "output": {
+      "kingdoms:breeder": 0.1
+    }
+  }
+}

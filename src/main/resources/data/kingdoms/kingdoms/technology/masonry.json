@@ -1,0 +1,14 @@
+{
+  "sort": 110,
+  "icon": "minecraft:stone_bricks",
+  "branch": "building",
+  "cost": 45,
+  "coins": 18,
+  "common": 2,
+  "effects": {
+    "output": {
+      "kingdoms:mason": 0.1
+    },
+    "defence": 0.05
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sort": 70,
+  "tool": "minecraft:iron_ingot",
+  "outfit": "minecraft:textures/entity/villager/profession/weaponsmith.png",
+  "work": {
+    "activity": "craft",
+    "blocks": "#kingdoms:workplace/smith"
+  },
+  "produces": {
+    "tools": 1.2
+  },
+  "consumes": {
+    "iron": 1,
+    "wood": 0.5
+  },
+  "wage": 0.16,
+  "share": 0.14,
+  "places": 1,
+  "places_per_level": 1,
+  "suits": [
+    "mining",
+    "military"
+  ],
+  "specialties": [
+    {
+      "id": "armourer",
+      "output": 1.15
+    },
+    {
+      "id": "thrifty",
+      "consumption": 0.7
+    }
+  ]
+}

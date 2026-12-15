@@ -1,0 +1,111 @@
+{
+  "sort": 70,
+  "castle": "mining",
+  "trait": {
+    "materials": 0.8,
+    "labour": 0.8
+  },
+  "yields": {
+    "iron": 1.6,
+    "stone": 1.4,
+    "food": 0.85,
+    "wood": 0.7,
+    "tools": 0.7
+  },
+  "houses": {
+    "wood": "dark_oak",
+    "stone": "red_sandstone",
+    "swaps": {
+      "white_terracotta": "orange_terracotta"
+    }
+  },
+  "miners": true,
+  "colors": [
+    "gray",
+    "red",
+    "black"
+  ],
+  "faith": "kingdoms:ember",
+  "names": {
+    "start": [
+      "Kar",
+      "Dun",
+      "Fer",
+      "Roc",
+      "Gol",
+      "Bar",
+      "Gran",
+      "Cu",
+      "Khaz"
+    ],
+    "middle": [
+      "ra",
+      "a",
+      "o",
+      "en",
+      "gr"
+    ],
+    "end": [
+      "drum",
+      "rossa",
+      "grim",
+      "pietra",
+      "vena",
+      "kuldur",
+      "forgia",
+      "rupe"
+    ],
+    "people": [
+      "Durin",
+      "Brunilde",
+      "Thrain",
+      "Helga",
+      "Orsk",
+      "Dagna",
+      "Balgrim",
+      "Frida",
+      "Gorm",
+      "Hilda"
+    ],
+    "dynasties": [
+      "Mazzaferro",
+      "Scavaroccia",
+      "Barbarame",
+      "Pietraviva",
+      "Forgiascura"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "polished_deepslate",
+      "deepslate_tiles"
+    ],
+    "wall": [
+      "deepslate_bricks",
+      "cracked_deepslate_bricks"
+    ],
+    "rampart": [
+      "deepslate_bricks",
+      "cobbled_deepslate",
+      "cracked_deepslate_bricks",
+      "polished_tuff"
+    ],
+    "road": [
+      "gravel",
+      "cobbled_deepslate",
+      "polished_tuff"
+    ],
+    "trim": "chiseled_deepslate",
+    "pillar": "polished_basalt",
+    "floor": "polished_deepslate",
+    "inlay": "waxed_cut_copper",
+    "roof_block": "waxed_cut_copper",
+    "roof_stairs": "waxed_cut_copper_stairs",
+    "roof_slab": "waxed_cut_copper_slab",
+    "stone": "deepslate_brick",
+    "wood": "dark_oak",
+    "glass": "gray_stained_glass_pane",
+    "light": "lantern",
+    "roof": "flat"
+  }
+}

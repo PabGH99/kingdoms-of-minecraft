@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 74120926,
+    "spacing": 30,
+    "separation": 10,
+    "exclusion_zone": {
+      "chunk_count": 10,
+      "other_set": "minecraft:villages"
+    }
+  },
+  "structures": [
+    {
+      "structure": "example:village_volcanic",
+      "weight": 1
+    }
+  ]
+}

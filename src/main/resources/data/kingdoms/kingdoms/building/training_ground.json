@@ -1,0 +1,43 @@
+{
+  "sort": 102,
+  "icon": "minecraft:target",
+  "purpose": "defence",
+  "look": {
+    "shape": "yard",
+    "width": 13,
+    "depth": 13
+  },
+  "suits": [
+    "military"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 35,
+        "stone": 15,
+        "iron": 4
+      },
+      "coins": 20,
+      "labour": 4,
+      "hands": 3,
+      "effects": {
+        "training": 0.5
+      },
+      "upkeep": 0.4
+    },
+    {
+      "materials": {
+        "wood": 50,
+        "stone": 30,
+        "iron": 10
+      },
+      "coins": 60,
+      "labour": 6,
+      "hands": 3,
+      "effects": {
+        "training": 1.0
+      },
+      "upkeep": 0.8
+    }
+  ]
+}

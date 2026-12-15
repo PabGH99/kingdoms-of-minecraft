@@ -1,0 +1,34 @@
+{
+  "sort": 250,
+  "icon": "minecraft:golden_sword",
+  "purpose": "defence",
+  "look": {
+    "shape": "monument",
+    "width": 17,
+    "depth": 11,
+    "banners": true
+  },
+  "technology": "kingdoms:architecture",
+  "wonder": true,
+  "triumph": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 120,
+        "stone": 450,
+        "iron": 70,
+        "tools": 20
+      },
+      "coins": 350,
+      "labour": 50,
+      "hands": 8,
+      "effects": {
+        "training": 0.6,
+        "comfort": 4,
+        "garrison": 2
+      },
+      "upkeep": 2
+    }
+  ]
+}

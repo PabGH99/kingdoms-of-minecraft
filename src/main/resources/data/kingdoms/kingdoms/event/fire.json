@@ -1,0 +1,26 @@
+{
+  "sort": 30,
+  "icon": "minecraft:campfire",
+  "good": false,
+  "weight": 9,
+  "days": 3,
+  "mood": -5,
+  "stock": {
+    "wood": -0.35,
+    "food": -0.15,
+    "tools": -0.2
+  },
+  "effects": {
+    "comfort": -2
+  },
+  "eased_by": [
+    "kingdoms:masonry",
+    "kingdoms:engineering"
+  ],
+  "remedy": {
+    "materials": {
+      "wood": 15,
+      "stone": 15
+    }
+  }
+}

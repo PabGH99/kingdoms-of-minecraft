@@ -1,0 +1,13 @@
+{
+  "sort": 10,
+  "icon": "minecraft:wheat",
+  "branch": "trades",
+  "cost": 35,
+  "coins": 14,
+  "common": 2,
+  "effects": {
+    "output": {
+      "kingdoms:farmer": 0.15
+    }
+  }
+}

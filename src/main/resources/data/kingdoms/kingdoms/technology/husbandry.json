@@ -1,0 +1,14 @@
+{
+  "sort": 20,
+  "icon": "minecraft:wheat_seeds",
+  "branch": "trades",
+  "cost": 40,
+  "coins": 16,
+  "common": 3,
+  "effects": {
+    "output": {
+      "kingdoms:breeder": 0.2
+    },
+    "growth": 0.03
+  }
+}

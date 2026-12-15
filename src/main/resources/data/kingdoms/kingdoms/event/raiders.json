@@ -1,0 +1,15 @@
+{
+  "sort": 40,
+  "icon": "minecraft:crossbow",
+  "good": false,
+  "weight": 9,
+  "days": 1,
+  "action": "raid",
+  "when": {
+    "min_population": 14
+  },
+  "eased_by": [
+    "kingdoms:tower",
+    "kingdoms:barracks"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sort": 240,
+  "icon": "minecraft:compass",
+  "branch": "society",
+  "cost": 130,
+  "coins": 52,
+  "requires": [
+    "kingdoms:writing"
+  ],
+  "effects": {
+    "trade": 0.1,
+    "output": {
+      "kingdoms:fisher": 0.15
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "kind=food": {
+      "model": "minecraft:block/hay_block"
+    },
+    "kind=wood": {
+      "model": "minecraft:block/oak_log",
+      "x": 90
+    },
+    "kind=stone": {
+      "model": "minecraft:block/cobblestone"
+    },
+    "kind=iron": {
+      "model": "minecraft:block/raw_iron_block"
+    },
+    "kind=tools": {
+      "model": "minecraft:block/barrel"
+    }
+  }
+}

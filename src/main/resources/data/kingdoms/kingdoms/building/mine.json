@@ -1,0 +1,59 @@
+{
+  "sort": 70,
+  "icon": "minecraft:iron_pickaxe",
+  "purpose": "craft",
+  "look": {
+    "shape": "mine",
+    "width": 11,
+    "depth": 13
+  },
+  "suits": [
+    "mining"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 20,
+        "iron": 10,
+        "tools": 4
+      },
+      "coins": 25,
+      "labour": 6,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:miner": 2,
+          "kingdoms:mason": 2
+        },
+        "output": {
+          "kingdoms:miner": 0.25,
+          "kingdoms:mason": 0.2
+        }
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 40,
+        "iron": 20,
+        "tools": 8
+      },
+      "coins": 80,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:miner": 4,
+          "kingdoms:mason": 4
+        },
+        "output": {
+          "kingdoms:miner": 0.45,
+          "kingdoms:mason": 0.35
+        }
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sort": 40,
+  "icon": "minecraft:iron_horse_armor",
+  "texture": "kingdoms:textures/entity/soldier/cavalry.png",
+  "role": "cavalry",
+  "health": 28,
+  "damage": 2.5,
+  "gear": {
+    "mainhand": "minecraft:iron_spear",
+    "body": "minecraft:iron_horse_armor"
+  },
+  "mounted": true,
+  "pace": 1.45,
+  "coins": 20,
+  "kit": {
+    "food": 20,
+    "iron": 8,
+    "tools": 2
+  },
+  "days": 5,
+  "drill": 0.5,
+  "wage": 1.7,
+  "share": 1.2,
+  "min_level": 1,
+  "from": [
+    "kingdoms:swordsman"
+  ]
+}

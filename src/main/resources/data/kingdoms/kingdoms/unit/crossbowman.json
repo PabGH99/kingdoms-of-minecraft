@@ -1,0 +1,15 @@
+{
+  "sort": 110,
+  "icon": "minecraft:crossbow",
+  "texture": "kingdoms:textures/entity/soldier/crossbowman.png",
+  "role": "archer",
+  "health": 24,
+  "damage": 2.8,
+  "gear": {
+    "mainhand": "minecraft:crossbow"
+  },
+  "hired": true,
+  "livery": false,
+  "wage": 2.0,
+  "min_level": 1
+}

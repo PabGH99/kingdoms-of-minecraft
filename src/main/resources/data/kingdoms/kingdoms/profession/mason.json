@@ -1,0 +1,32 @@
+{
+  "sort": 60,
+  "tool": "minecraft:stone_pickaxe",
+  "outfit": "minecraft:textures/entity/villager/profession/mason.png",
+  "work": {
+    "activity": "hew",
+    "blocks": "#kingdoms:workplace/mason"
+  },
+  "produces": {
+    "stone": 7
+  },
+  "wage": 0.1,
+  "share": 0.16,
+  "suits": [
+    "mining"
+  ],
+  "source": {
+    "biomes": "#kingdoms:rich_in/stone",
+    "richness": 4000,
+    "everywhere": 0.4
+  },
+  "specialties": [
+    {
+      "id": "quarryman",
+      "output": 1.2
+    },
+    {
+      "id": "stonecutter",
+      "output": 1.12
+    }
+  ]
+}

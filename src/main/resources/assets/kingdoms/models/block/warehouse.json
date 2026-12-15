@@ -1,0 +1,274 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "kingdoms:block/warehouse_side",
+    "side": "kingdoms:block/warehouse_side",
+    "top": "kingdoms:block/throne_wood",
+    "book": "kingdoms:block/warehouse_book"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        12,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side",
+          "uv": [
+            1,
+            4,
+            15,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#side",
+          "uv": [
+            1,
+            4,
+            15,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#side",
+          "uv": [
+            1,
+            4,
+            15,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#side",
+          "uv": [
+            1,
+            4,
+            15,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#side",
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ]
+        },
+        "down": {
+          "texture": "#side",
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#top",
+          "uv": [
+            0,
+            2,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#top",
+          "uv": [
+            0,
+            2,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#top",
+          "uv": [
+            0,
+            2,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#top",
+          "uv": [
+            0,
+            2,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#top",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#top",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        14,
+        4
+      ],
+      "to": [
+        13,
+        14.75,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#book",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#book",
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#book",
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#book",
+          "uv": [
+            0,
+            14,
+            12,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#book",
+          "uv": [
+            0,
+            14,
+            12,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        14,
+        2
+      ],
+      "to": [
+        15,
+        16,
+        3.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        },
+        "south": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        },
+        "east": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        },
+        "west": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        },
+        "up": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        },
+        "down": {
+          "texture": "#book",
+          "uv": [
+            0,
+            12.25,
+            2,
+            13.75
+          ]
+        }
+      }
+    }
+  ]
+}

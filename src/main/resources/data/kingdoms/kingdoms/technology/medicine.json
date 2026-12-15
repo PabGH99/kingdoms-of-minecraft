@@ -1,0 +1,15 @@
+{
+  "sort": 230,
+  "icon": "minecraft:glistering_melon_slice",
+  "branch": "society",
+  "cost": 110,
+  "coins": 44,
+  "requires": [
+    "kingdoms:writing"
+  ],
+  "common": 4,
+  "effects": {
+    "growth": 0.05,
+    "comfort": 1
+  }
+}

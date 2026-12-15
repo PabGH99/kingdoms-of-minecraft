@@ -1,0 +1,24 @@
+{
+  "sort": 25,
+  "icon": "minecraft:iron_spear",
+  "texture": "kingdoms:textures/entity/soldier/pikeman.png",
+  "role": "infantry",
+  "health": 28,
+  "damage": 3,
+  "gear": {
+    "mainhand": "minecraft:iron_spear"
+  },
+  "coins": 8,
+  "kit": {
+    "iron": 5,
+    "wood": 4,
+    "tools": 1
+  },
+  "days": 4,
+  "wage": 1.2,
+  "share": 2.5,
+  "technology": "kingdoms:drill",
+  "from": [
+    "kingdoms:recruit"
+  ]
+}

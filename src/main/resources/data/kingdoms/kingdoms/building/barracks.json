@@ -1,0 +1,84 @@
+{
+  "sort": 90,
+  "icon": "minecraft:iron_sword",
+  "purpose": "defence",
+  "look": {
+    "shape": "hall",
+    "width": 13,
+    "depth": 11,
+    "storeys": 1,
+    "banners": true,
+    "furnishing": [
+      "minecraft:red_bed",
+      "minecraft:red_bed",
+      "minecraft:red_bed",
+      "minecraft:red_bed",
+      "minecraft:grindstone",
+      "minecraft:barrel",
+      "minecraft:target",
+      "minecraft:chest"
+    ]
+  },
+  "suits": [
+    "military"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 60,
+        "iron": 15
+      },
+      "coins": 35,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "garrison": 4,
+        "places": {
+          "kingdoms:guard": 2
+        },
+        "training": 0.5,
+        "defence": 0.1
+      },
+      "upkeep": 1.2
+    },
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 80,
+        "iron": 30
+      },
+      "coins": 100,
+      "labour": 10,
+      "hands": 3,
+      "effects": {
+        "garrison": 8,
+        "places": {
+          "kingdoms:guard": 4
+        },
+        "training": 1.0,
+        "defence": 0.15
+      },
+      "upkeep": 2.4
+    },
+    {
+      "materials": {
+        "wood": 80,
+        "stone": 110,
+        "iron": 45
+      },
+      "coins": 180,
+      "labour": 12,
+      "hands": 4,
+      "effects": {
+        "garrison": 12,
+        "places": {
+          "kingdoms:guard": 5
+        },
+        "training": 1.4,
+        "defence": 0.2
+      },
+      "upkeep": 3.2
+    }
+  ]
+}

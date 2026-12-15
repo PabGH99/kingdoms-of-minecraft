@@ -1,0 +1,26 @@
+{
+  "sort": 50,
+  "icon": "minecraft:barrier",
+  "good": false,
+  "weight": 7,
+  "days": 6,
+  "spread": 4,
+  "mood": -2,
+  "when": {
+    "min_level": 1
+  },
+  "effects": {
+    "trade": -0.5,
+    "taxes": -0.1,
+    "output": {
+      "kingdoms:merchant": -0.35
+    }
+  },
+  "eased_by": [
+    "kingdoms:coinage",
+    "kingdoms:bank"
+  ],
+  "remedy": {
+    "coins": 30
+  }
+}

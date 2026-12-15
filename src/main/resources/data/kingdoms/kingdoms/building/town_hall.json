@@ -1,0 +1,58 @@
+{
+  "sort": 130,
+  "icon": "minecraft:bell",
+  "purpose": "administration",
+  "look": {
+    "shape": "hall",
+    "width": 13,
+    "depth": 13,
+    "storeys": 2,
+    "banners": true,
+    "furnishing": [
+      "minecraft:bookshelf",
+      "minecraft:lectern",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:cartography_table",
+      "minecraft:bookshelf",
+      "minecraft:barrel",
+      "minecraft:bookshelf",
+      "minecraft:chest"
+    ]
+  },
+  "min_level": 1,
+  "stages": [
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 80,
+        "iron": 10
+      },
+      "coins": 60,
+      "labour": 10,
+      "hands": 4,
+      "effects": {
+        "sites": 1,
+        "taxes": 0.08,
+        "comfort": 2
+      },
+      "upkeep": 1.2
+    },
+    {
+      "materials": {
+        "wood": 80,
+        "stone": 120,
+        "iron": 20
+      },
+      "coins": 160,
+      "labour": 12,
+      "hands": 4,
+      "effects": {
+        "sites": 2,
+        "taxes": 0.15,
+        "comfort": 3
+      },
+      "upkeep": 2.4
+    }
+  ]
+}

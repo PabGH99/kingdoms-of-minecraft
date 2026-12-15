@@ -1,0 +1,32 @@
+{
+  "sort": 210,
+  "icon": "minecraft:golden_helmet",
+  "purpose": "administration",
+  "look": {
+    "shape": "colossus",
+    "width": 15,
+    "depth": 15,
+    "banners": true
+  },
+  "technology": "kingdoms:engineering",
+  "wonder": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 250,
+        "stone": 650,
+        "iron": 130,
+        "tools": 20
+      },
+      "coins": 450,
+      "labour": 70,
+      "hands": 8,
+      "effects": {
+        "taxes": 0.12,
+        "comfort": 3
+      },
+      "upkeep": 2
+    }
+  ]
+}

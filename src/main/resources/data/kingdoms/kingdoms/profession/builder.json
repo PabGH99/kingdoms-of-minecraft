@@ -1,0 +1,23 @@
+{
+  "sort": 100,
+  "tool": "minecraft:bricks",
+  "outfit": "minecraft:textures/entity/villager/profession/leatherworker.png",
+  "work": {
+    "activity": "build"
+  },
+  "building": 1,
+  "wage": 0.1,
+  "share": 0,
+  "places": 2,
+  "places_per_level": 2,
+  "specialties": [
+    {
+      "id": "carpenter",
+      "output": 1.2
+    },
+    {
+      "id": "foreman",
+      "output": 1.15
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "kingdoms:village",
+  "biomes": "#minecraft:has_structure/village_snowy",
+  "culture": "nordic",
+  "spawn_overrides": {},
+  "start_pool": "minecraft:village/snowy/town_centers",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

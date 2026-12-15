@@ -1,0 +1,33 @@
+{
+  "sort": 230,
+  "icon": "minecraft:netherite_chestplate",
+  "purpose": "defence",
+  "look": {
+    "shape": "fortress",
+    "width": 27,
+    "depth": 27,
+    "banners": true
+  },
+  "technology": "kingdoms:siegecraft",
+  "wonder": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 250,
+        "stone": 800,
+        "iron": 110,
+        "tools": 20
+      },
+      "coins": 450,
+      "labour": 70,
+      "hands": 8,
+      "effects": {
+        "defence": 0.6,
+        "garrison": 5,
+        "training": 0.3
+      },
+      "upkeep": 2
+    }
+  ]
+}

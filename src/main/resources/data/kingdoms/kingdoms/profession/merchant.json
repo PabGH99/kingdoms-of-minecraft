@@ -1,0 +1,26 @@
+{
+  "sort": 80,
+  "tool": "minecraft:emerald",
+  "outfit": "minecraft:textures/entity/villager/profession/librarian.png",
+  "work": {
+    "activity": "stroll"
+  },
+  "coins": 1.4,
+  "wage": 0.1,
+  "share": 0.12,
+  "places": 1,
+  "places_per_level": 1,
+  "suits": [
+    "commercial"
+  ],
+  "specialties": [
+    {
+      "id": "haggler",
+      "output": 1.25
+    },
+    {
+      "id": "shopkeeper",
+      "output": 1.15
+    }
+  ]
+}

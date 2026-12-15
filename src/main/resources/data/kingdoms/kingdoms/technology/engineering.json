@@ -1,0 +1,17 @@
+{
+  "sort": 130,
+  "icon": "minecraft:piston",
+  "branch": "building",
+  "cost": 240,
+  "coins": 96,
+  "requires": [
+    "kingdoms:architecture",
+    "kingdoms:irrigation"
+  ],
+  "effects": {
+    "output": {
+      "kingdoms:builder": 0.1
+    },
+    "comfort": 1
+  }
+}

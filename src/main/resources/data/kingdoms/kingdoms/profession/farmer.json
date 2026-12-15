@@ -1,0 +1,28 @@
+{
+  "sort": 10,
+  "tool": "minecraft:iron_hoe",
+  "outfit": "minecraft:textures/entity/villager/profession/farmer.png",
+  "work": {
+    "activity": "harvest"
+  },
+  "produces": {
+    "food": 7
+  },
+  "wage": 0.08,
+  "share": 1.0,
+  "places": 5,
+  "places_per_level": 3,
+  "suits": [
+    "agricultural"
+  ],
+  "specialties": [
+    {
+      "id": "reaper",
+      "output": 1.15
+    },
+    {
+      "id": "ploughman",
+      "output": 1.1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sort": 240,
+  "icon": "minecraft:nautilus_shell",
+  "purpose": "trade",
+  "look": {
+    "shape": "harbour",
+    "width": 19,
+    "depth": 29,
+    "banners": true
+  },
+  "technology": "kingdoms:navigation",
+  "wonder": true,
+  "coastal": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 650,
+        "stone": 350,
+        "iron": 70,
+        "tools": 20
+      },
+      "coins": 450,
+      "labour": 70,
+      "hands": 8,
+      "effects": {
+        "trade": 0.35,
+        "output": {
+          "kingdoms:fisher": 0.3
+        }
+      },
+      "upkeep": 2
+    }
+  ]
+}

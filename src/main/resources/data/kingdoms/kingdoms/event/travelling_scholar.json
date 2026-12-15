@@ -1,0 +1,7 @@
+{
+  "sort": 150,
+  "icon": "minecraft:book",
+  "good": true,
+  "weight": 7,
+  "action": "insight"
+}

@@ -1,0 +1,34 @@
+{
+  "sort": 50,
+  "tool": "minecraft:iron_pickaxe",
+  "outfit": "minecraft:textures/entity/villager/profession/toolsmith.png",
+  "work": {
+    "activity": "hew",
+    "blocks": "#kingdoms:workplace/miner"
+  },
+  "produces": {
+    "iron": 1.5,
+    "stone": 2.5
+  },
+  "wage": 0.14,
+  "share": 0.2,
+  "suits": [
+    "mining"
+  ],
+  "source": {
+    "biomes": "#kingdoms:rich_in/ore",
+    "richness": 900,
+    "everywhere": 0.35
+  },
+  "specialties": [
+    {
+      "id": "ironfinder",
+      "output": 1.2
+    },
+    {
+      "id": "caver",
+      "output": 1.05,
+      "travel": 0.6
+    }
+  ]
+}

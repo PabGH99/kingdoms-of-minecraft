@@ -1,0 +1,26 @@
+{
+  "sort": 90,
+  "tool": "minecraft:iron_sword",
+  "outfit": "minecraft:textures/entity/villager/profession/armorer.png",
+  "work": {
+    "activity": "patrol"
+  },
+  "order": 14,
+  "wage": 0.14,
+  "share": 0.1,
+  "places": 1,
+  "places_per_level": 1,
+  "suits": [
+    "military"
+  ],
+  "specialties": [
+    {
+      "id": "watchman",
+      "output": 1.25
+    },
+    {
+      "id": "peacekeeper",
+      "output": 1.15
+    }
+  ]
+}

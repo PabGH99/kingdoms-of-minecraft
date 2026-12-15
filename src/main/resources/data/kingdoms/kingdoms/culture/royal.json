@@ -1,0 +1,111 @@
+{
+  "sort": 10,
+  "castle": "royal",
+  "trait": {
+    "patience": 0.4,
+    "majesty": 0.5
+  },
+  "yields": {
+    "food": 1.15
+  },
+  "colors": [
+    "blue",
+    "red",
+    "purple"
+  ],
+  "faith": "kingdoms:sun",
+  "names": {
+    "start": [
+      "Val",
+      "Mont",
+      "Cor",
+      "Al",
+      "Bel",
+      "Ser",
+      "Ar",
+      "Ros",
+      "Cast",
+      "Mar",
+      "Fior",
+      "Gran"
+    ],
+    "middle": [
+      "do",
+      "te",
+      "a",
+      "e",
+      "var",
+      "le",
+      "bo",
+      "ra"
+    ],
+    "end": [
+      "ria",
+      "mara",
+      "lia",
+      "fort",
+      "bona",
+      "dor",
+      "monte",
+      "castro",
+      "chiara",
+      "regia"
+    ],
+    "people": [
+      "Aldovino",
+      "Teodora",
+      "Guglielmo",
+      "Isabella",
+      "Ruggero",
+      "Matilde",
+      "Federico",
+      "Costanza",
+      "Lotario",
+      "Beatrice",
+      "Ottone",
+      "Eleonora"
+    ],
+    "dynasties": [
+      "di Valmora",
+      "Montefalco",
+      "della Rocca",
+      "Altavilla",
+      "Corvino",
+      "Belmonte",
+      "Serravalle"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "polished_andesite",
+      "stone_bricks"
+    ],
+    "wall": [
+      "stone_bricks",
+      "cracked_stone_bricks"
+    ],
+    "rampart": [
+      "stone_bricks",
+      "cobblestone",
+      "cracked_stone_bricks",
+      "mossy_stone_bricks"
+    ],
+    "road": [
+      "dirt_path",
+      "gravel",
+      "cobblestone"
+    ],
+    "trim": "chiseled_stone_bricks",
+    "pillar": "dark_oak_log",
+    "floor": "spruce_planks",
+    "inlay": "polished_andesite",
+    "roof_block": "deepslate_tiles",
+    "roof_stairs": "deepslate_tile_stairs",
+    "roof_slab": "deepslate_tile_slab",
+    "stone": "stone_brick",
+    "wood": "dark_oak",
+    "glass": "glass_pane",
+    "light": "lantern",
+    "roof": "gable"
+  }
+}

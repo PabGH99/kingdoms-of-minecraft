@@ -1,0 +1,59 @@
+{
+  "sort": 82,
+  "icon": "minecraft:gold_ingot",
+  "purpose": "trade",
+  "look": {
+    "shape": "hall",
+    "width": 11,
+    "depth": 11,
+    "storeys": 2,
+    "banners": true,
+    "furnishing": [
+      "minecraft:barrel",
+      "minecraft:chest",
+      "minecraft:lectern",
+      "minecraft:gold_block",
+      "minecraft:chest",
+      "minecraft:barrel",
+      "minecraft:cartography_table",
+      "minecraft:chest"
+    ]
+  },
+  "suits": [
+    "commercial"
+  ],
+  "min_level": 1,
+  "technology": "kingdoms:coinage",
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 90,
+        "iron": 20
+      },
+      "coins": 60,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "taxes": 0.1,
+        "trade": 0.12
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 130,
+        "iron": 35
+      },
+      "coins": 160,
+      "labour": 10,
+      "hands": 3,
+      "effects": {
+        "taxes": 0.18,
+        "trade": 0.2
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

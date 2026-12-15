@@ -1,0 +1,55 @@
+{
+  "sort": 115,
+  "icon": "minecraft:enchanted_book",
+  "purpose": "learning",
+  "look": {
+    "shape": "hall",
+    "width": 15,
+    "depth": 13,
+    "storeys": 2,
+    "banners": false,
+    "furnishing": [
+      "minecraft:bookshelf",
+      "minecraft:lectern",
+      "minecraft:bookshelf",
+      "minecraft:bookshelf",
+      "minecraft:brewing_stand",
+      "minecraft:bookshelf",
+      "minecraft:cartography_table",
+      "minecraft:bookshelf"
+    ]
+  },
+  "min_level": 2,
+  "technology": "kingdoms:philosophy",
+  "stages": [
+    {
+      "materials": {
+        "wood": 110,
+        "stone": 110,
+        "iron": 10
+      },
+      "coins": 70,
+      "labour": 12,
+      "hands": 4,
+      "effects": {
+        "learning": 1.2
+      },
+      "upkeep": 1.6
+    },
+    {
+      "materials": {
+        "wood": 150,
+        "stone": 160,
+        "iron": 20
+      },
+      "coins": 180,
+      "labour": 14,
+      "hands": 4,
+      "effects": {
+        "learning": 2.2,
+        "comfort": 1
+      },
+      "upkeep": 2.6
+    }
+  ]
+}

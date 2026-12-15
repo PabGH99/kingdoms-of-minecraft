@@ -1,0 +1,9 @@
+{
+  "type": "kingdoms:village",
+  "biomes": "#minecraft:has_structure/village_taiga",
+  "culture": "nordic",
+  "spawn_overrides": {},
+  "start_pool": "minecraft:village/taiga/town_centers",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

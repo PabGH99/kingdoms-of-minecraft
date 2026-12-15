@@ -1,0 +1,12 @@
+{
+  "sort": 130,
+  "icon": "minecraft:bundle",
+  "good": true,
+  "weight": 9,
+  "people": 0.15,
+  "when": {
+    "min_mood": 50,
+    "room": true
+  },
+  "mood": 1
+}

@@ -1,0 +1,110 @@
+{
+  "sort": 40,
+  "castle": "tropical",
+  "trait": {
+    "growth": 0.12,
+    "renewal": 1
+  },
+  "yields": {
+    "wood": 1.3,
+    "food": 1.1,
+    "stone": 0.9,
+    "iron": 0.9,
+    "tools": 0.9
+  },
+  "houses": {
+    "wood": "jungle",
+    "stone": "mossy_cobblestone",
+    "swaps": {
+      "white_terracotta": "bamboo_planks"
+    }
+  },
+  "colors": [
+    "green",
+    "red",
+    "cyan"
+  ],
+  "faith": "kingdoms:root",
+  "names": {
+    "start": [
+      "Ix",
+      "Chak",
+      "Tul",
+      "Pal",
+      "Co",
+      "Yax",
+      "Uax",
+      "Kal",
+      "Bal"
+    ],
+    "middle": [
+      "a",
+      "en",
+      "i",
+      "ac",
+      "u"
+    ],
+    "end": [
+      "mul",
+      "tun",
+      "cab",
+      "huil",
+      "tan",
+      "pec",
+      "lum",
+      "kal"
+    ],
+    "people": [
+      "Itzam",
+      "Ixchel",
+      "Balam",
+      "Nicté",
+      "Kinich",
+      "Sacnité",
+      "Pacal",
+      "Yatzil",
+      "Chaac",
+      "Itzel"
+    ],
+    "dynasties": [
+      "Balamté",
+      "Kukul",
+      "Ek'Chuah",
+      "Nohoch",
+      "Yaxkin"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "mossy_cobblestone",
+      "cobblestone"
+    ],
+    "wall": [
+      "bamboo_planks",
+      "jungle_planks",
+      "bamboo_mosaic"
+    ],
+    "rampart": [
+      "mossy_stone_bricks",
+      "stone_bricks",
+      "mossy_cobblestone"
+    ],
+    "road": [
+      "dirt_path",
+      "mossy_cobblestone",
+      "rooted_dirt"
+    ],
+    "trim": "stripped_jungle_log",
+    "pillar": "jungle_log",
+    "floor": "jungle_planks",
+    "inlay": "bamboo_mosaic",
+    "roof_block": "jungle_planks",
+    "roof_stairs": "jungle_stairs",
+    "roof_slab": "jungle_slab",
+    "stone": "mossy_cobblestone",
+    "wood": "jungle",
+    "glass": "green_stained_glass_pane",
+    "light": "lantern",
+    "roof": "hip"
+  }
+}

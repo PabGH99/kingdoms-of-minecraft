@@ -1,0 +1,7 @@
+{
+  "sort": 60,
+  "icon": "minecraft:flint_and_steel",
+  "good": false,
+  "weight": 5,
+  "action": "incident"
+}

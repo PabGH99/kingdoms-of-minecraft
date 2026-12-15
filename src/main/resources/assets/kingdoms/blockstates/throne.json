@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "kingdoms:block/throne"
+    },
+    "facing=east": {
+      "model": "kingdoms:block/throne",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kingdoms:block/throne",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kingdoms:block/throne",
+      "y": 270
+    }
+  }
+}

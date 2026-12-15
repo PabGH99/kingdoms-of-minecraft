@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "kingdoms-test",
+	"version": "1.0.0",
+	"name": "Kingdoms of Minecraft tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"net.kingdomsmod.test.KingdomsClientTest"
+		]
+	},
+	"depends": {
+		"kingdoms": "*"
+	}
+}

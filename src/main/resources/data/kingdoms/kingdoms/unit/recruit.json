@@ -1,0 +1,13 @@
+{
+  "sort": 10,
+  "icon": "minecraft:stone_sword",
+  "texture": "kingdoms:textures/entity/soldier/recruit.png",
+  "role": "infantry",
+  "health": 20,
+  "damage": 1,
+  "gear": {
+    "mainhand": "minecraft:stone_sword"
+  },
+  "wage": 0.8,
+  "share": 0
+}

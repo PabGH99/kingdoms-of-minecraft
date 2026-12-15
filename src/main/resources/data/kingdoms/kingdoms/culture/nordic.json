@@ -1,0 +1,103 @@
+{
+  "sort": 20,
+  "castle": "nordic",
+  "trait": {
+    "infantry": 0.15
+  },
+  "yields": {
+    "wood": 1.3,
+    "iron": 1.15,
+    "food": 0.95
+  },
+  "colors": [
+    "blue",
+    "gray",
+    "cyan",
+    "black"
+  ],
+  "faith": "kingdoms:moon",
+  "names": {
+    "start": [
+      "Skol",
+      "Hjal",
+      "Varg",
+      "Thor",
+      "Eis",
+      "Frost",
+      "Bjor",
+      "Ulf",
+      "Grim",
+      "Sten",
+      "Hrafn"
+    ],
+    "middle": [
+      "a",
+      "en",
+      "e",
+      "in"
+    ],
+    "end": [
+      "heim",
+      "gard",
+      "vik",
+      "stad",
+      "fjell",
+      "holm",
+      "borg",
+      "dal"
+    ],
+    "people": [
+      "Sigurd",
+      "Astrid",
+      "Harald",
+      "Freydis",
+      "Ragnvald",
+      "Ingrid",
+      "Leif",
+      "Solveig",
+      "Torsten",
+      "Gunnhild"
+    ],
+    "dynasties": [
+      "Ulfsen",
+      "Járnhand",
+      "Stormborn",
+      "Hvitserk",
+      "Skjold",
+      "Vetrfolk"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "cobbled_deepslate",
+      "cobblestone"
+    ],
+    "wall": [
+      "spruce_planks",
+      "stripped_spruce_wood"
+    ],
+    "rampart": [
+      "cobblestone",
+      "cobbled_deepslate",
+      "mossy_cobblestone",
+      "polished_andesite"
+    ],
+    "road": [
+      "dirt_path",
+      "gravel",
+      "coarse_dirt"
+    ],
+    "trim": "stripped_dark_oak_log",
+    "pillar": "spruce_log",
+    "floor": "dark_oak_planks",
+    "inlay": "polished_deepslate",
+    "roof_block": "dark_oak_planks",
+    "roof_stairs": "dark_oak_stairs",
+    "roof_slab": "dark_oak_slab",
+    "stone": "cobblestone",
+    "wood": "spruce",
+    "glass": "glass_pane",
+    "light": "lantern",
+    "roof": "steep"
+  }
+}

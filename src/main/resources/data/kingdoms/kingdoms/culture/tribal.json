@@ -1,0 +1,102 @@
+{
+  "sort": 50,
+  "castle": "tribal",
+  "trait": {
+    "cavalry_cost": 0.6,
+    "cavalry_pace": 1.15,
+    "horses": 3
+  },
+  "yields": {
+    "food": 1.15,
+    "iron": 1.05
+  },
+  "colors": [
+    "red",
+    "brown",
+    "black"
+  ],
+  "faith": "kingdoms:ember",
+  "names": {
+    "start": [
+      "Za",
+      "Mbu",
+      "Ko",
+      "Tum",
+      "Ka",
+      "Nya",
+      "Sho",
+      "Lu",
+      "Ndo"
+    ],
+    "middle": [
+      "ra",
+      "ba",
+      "ma",
+      "ka",
+      "lu",
+      "n"
+    ],
+    "end": [
+      "ngo",
+      "ri",
+      "ndu",
+      "wana",
+      "ko",
+      "mbe",
+      "sha",
+      "nda"
+    ],
+    "people": [
+      "Jabari",
+      "Amara",
+      "Kwame",
+      "Zuri",
+      "Tendai",
+      "Nala",
+      "Sekou",
+      "Adia",
+      "Chike",
+      "Imani"
+    ],
+    "dynasties": [
+      "Simbara",
+      "wa Moto",
+      "Ndovu",
+      "Asante",
+      "Kifaru"
+    ]
+  },
+  "materials": {
+    "plinth": [
+      "packed_mud",
+      "terracotta"
+    ],
+    "wall": [
+      "terracotta",
+      "orange_terracotta",
+      "packed_mud"
+    ],
+    "rampart": [
+      "mud_bricks",
+      "packed_mud",
+      "terracotta"
+    ],
+    "road": [
+      "dirt_path",
+      "coarse_dirt",
+      "packed_mud"
+    ],
+    "trim": "stripped_acacia_log",
+    "pillar": "acacia_log",
+    "floor": "acacia_planks",
+    "inlay": "red_terracotta",
+    "roof_block": "acacia_planks",
+    "roof_stairs": "acacia_stairs",
+    "roof_slab": "acacia_slab",
+    "stone": "mud_brick",
+    "wood": "acacia",
+    "glass": "orange_stained_glass_pane",
+    "light": "lantern",
+    "roof": "hip"
+  }
+}

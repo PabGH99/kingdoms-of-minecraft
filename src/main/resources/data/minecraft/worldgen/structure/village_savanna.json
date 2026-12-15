@@ -1,0 +1,9 @@
+{
+  "type": "kingdoms:village",
+  "biomes": "#minecraft:has_structure/village_savanna",
+  "culture": "tribal",
+  "spawn_overrides": {},
+  "start_pool": "minecraft:village/savanna/town_centers",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

@@ -1,0 +1,65 @@
+{
+  "sort": 60,
+  "icon": "minecraft:anvil",
+  "purpose": "craft",
+  "look": {
+    "shape": "hall",
+    "width": 9,
+    "depth": 9,
+    "storeys": 1,
+    "banners": false,
+    "furnishing": [
+      "minecraft:blast_furnace",
+      "minecraft:anvil",
+      "minecraft:grindstone",
+      "minecraft:furnace",
+      "minecraft:smithing_table",
+      "minecraft:cauldron",
+      "minecraft:barrel"
+    ]
+  },
+  "suits": [
+    "mining",
+    "military"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 20,
+        "stone": 50,
+        "iron": 15
+      },
+      "coins": 25,
+      "labour": 6,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:smith": 2
+        },
+        "output": {
+          "kingdoms:smith": 0.15
+        }
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 30,
+        "stone": 70,
+        "iron": 30
+      },
+      "coins": 70,
+      "labour": 8,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:smith": 4
+        },
+        "output": {
+          "kingdoms:smith": 0.3
+        }
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

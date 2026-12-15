@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "kingdoms",
+	"version": "${version}",
+	"name": "Kingdoms of Minecraft",
+	"description": "Turns villages into living kingdoms: rulers, crowns, cultures, economy, diplomacy and war.",
+	"authors": [],
+	"license": "LGPL-3.0-only",
+	"icon": "assets/kingdoms/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.kingdomsmod.Kingdoms"
+		],
+		"client": [
+			"net.kingdomsmod.client.KingdomsClient"
+		]
+	},
+	"mixins": [
+		"kingdoms.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

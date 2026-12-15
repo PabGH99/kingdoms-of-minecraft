@@ -1,0 +1,11 @@
+{
+  "sort": 310,
+  "icon": "minecraft:target",
+  "branch": "war",
+  "cost": 45,
+  "coins": 18,
+  "common": 3,
+  "effects": {
+    "training": 0.2
+  }
+}

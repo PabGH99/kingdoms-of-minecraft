@@ -1,0 +1,51 @@
+{
+  "sort": 80,
+  "icon": "minecraft:emerald",
+  "purpose": "trade",
+  "look": {
+    "shape": "market",
+    "width": 13,
+    "depth": 13
+  },
+  "suits": [
+    "commercial"
+  ],
+  "stages": [
+    {
+      "materials": {
+        "wood": 40,
+        "stone": 30
+      },
+      "coins": 30,
+      "labour": 5,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:merchant": 3
+        },
+        "output": {
+          "kingdoms:merchant": 0.15
+        }
+      },
+      "upkeep": 0.8
+    },
+    {
+      "materials": {
+        "wood": 60,
+        "stone": 50
+      },
+      "coins": 90,
+      "labour": 7,
+      "hands": 3,
+      "effects": {
+        "places": {
+          "kingdoms:merchant": 5
+        },
+        "output": {
+          "kingdoms:merchant": 0.3
+        }
+      },
+      "upkeep": 1.6
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "sort": 200,
+  "icon": "minecraft:bell",
+  "purpose": "welfare",
+  "look": {
+    "shape": "cathedral",
+    "width": 21,
+    "depth": 31
+  },
+  "technology": "kingdoms:philosophy",
+  "wonder": true,
+  "min_level": 2,
+  "stages": [
+    {
+      "materials": {
+        "wood": 250,
+        "stone": 550,
+        "iron": 70,
+        "tools": 20
+      },
+      "coins": 450,
+      "labour": 70,
+      "hands": 8,
+      "effects": {
+        "comfort": 7,
+        "growth": 0.05
+      },
+      "upkeep": 2
+    }
+  ]
+}

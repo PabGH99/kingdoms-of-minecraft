@@ -1,0 +1,15 @@
+{
+  "sort": 340,
+  "icon": "minecraft:tnt",
+  "branch": "war",
+  "cost": 240,
+  "coins": 96,
+  "requires": [
+    "kingdoms:logistics",
+    "kingdoms:masonry"
+  ],
+  "siege": 0.5,
+  "effects": {
+    "defence": 0.15
+  }
+}
