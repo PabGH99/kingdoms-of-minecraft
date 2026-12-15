@@ -1,4 +1,4 @@
-KINGDOMS OF MINECRAFT
+KINGDOMS ARCANE
 Documento di progetto completo
 Game Design Document e specifiche funzionali preliminari
 
@@ -6,7 +6,7 @@ Game Design Document e specifiche funzionali preliminari
 1. IDENTITÀ DEL PROGETTO
 ============================================================
 
-Nome di lavoro: Kingdoms of Minecraft
+Nome: Kingdoms Arcane (fino al 2026-12-15 "Kingdoms of Minecraft"; cambiato perché Modrinth non vuole "Minecraft" nel nome)
 Piattaforma: Minecraft Java Edition
 Mod loader scelto: Fabric
 Tipo di progetto: mod complessa di simulazione medievale, gestione di regni, diplomazia, economia, popolazione, eserciti e conquista territoriale.

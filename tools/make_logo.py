@@ -1,4 +1,4 @@
-"""Draws the Kingdoms of Minecraft logo by hand: a shield with a blocky castle, a crown and two
+"""Draws the Kingdoms Arcane logo by hand: a shield with a blocky castle, a crown and two
 crossed swords, laid over a real in-game shader screenshot. No generated imagery anywhere.
 
 python tools/make_logo.py <background.png> <out_dir>

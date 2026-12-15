@@ -1,5 +1,5 @@
 {
-  "key.category.kingdoms.kingdoms": "Kingdoms of Minecraft",
+  "key.category.kingdoms.kingdoms": "Kingdoms Arcane",
   "key.kingdoms.register": "Open the royal register",
   "key.kingdoms.rally": "Rally or halt the companies nearby",
   "item.kingdoms.crown": "Crown",
@@ -1344,7 +1344,7 @@
   "gui.kingdoms.options.visible_workers.hint": "How many workers you see in each town. Fewer if the game stutters: the work stays the same.",
   "gui.kingdoms.options.workers_change_blocks": "Real harvests",
   "gui.kingdoms.options.workers_change_blocks.hint": "Workers really harvest and replant fields and trees",
-  "advancement.kingdoms.arrival": "Kingdoms of Minecraft",
+  "advancement.kingdoms.arrival": "Kingdoms Arcane",
   "advancement.kingdoms.arrival.description": "Enter a village: each has a king, an army and a story. Press K to read its register, M to open the map.",
   "advancement.kingdoms.crown": "Long live the king!",
   "advancement.kingdoms.crown.description": "Win a crown and put it on: from then on the realm is yours.",

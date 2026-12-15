@@ -1,4 +1,4 @@
-# Kingdoms of Minecraft
+# Kingdoms Arcane
 
 I villaggi diventano regni: hanno un livello, una cultura, uno stemma, un re con la sua corona, soldati,
 un'economia e un popolo che può ribellarsi. Minecraft Java 26.2, Fabric, Java 25.
@@ -120,7 +120,7 @@ ha anche un'API in Java con gli eventi. La guida è in [docs/ADDON.md](docs/ADDO
 
 | Cosa | Comando |
 |---|---|
-| Costruire il jar | `gradlew build`, poi `build/libs/kingdoms-of-minecraft-<versione>.jar` |
+| Costruire il jar | `gradlew build`, poi `build/libs/kingdoms-arcane-<versione>.jar` |
 | Provare nel gioco | `gradlew runClient` |
 | Test automatici nel gioco vero, con screenshot | `gradlew runClientGameTest -Pscenario=tour` oppure `menu`, `reign` o `long` |
 | Rigenerare texture, dati e testi | `python tools/make_textures.py`, `make_data.py`, `make_lang.py` |
@@ -130,4 +130,4 @@ I file in `assets/kingdoms` e `data` escono dagli script in `tools/`: si modific
 ## Licenza
 
 Codice e file di gioco sono sotto **LGPL-3.0-only** ([LICENSE](LICENSE), che si appoggia alla GPL 3 in [COPYING](COPYING)).
-Il nome "Kingdoms of Minecraft", il logo e le immagini promozionali restano riservati: i dettagli sono in [NOTICE.md](NOTICE.md).
+Il nome "Kingdoms Arcane", il logo e le immagini promozionali restano riservati: i dettagli sono in [NOTICE.md](NOTICE.md).

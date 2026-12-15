@@ -1,4 +1,4 @@
-# Kingdoms of Minecraft: roadmap
+# Kingdoms Arcane: roadmap
 
 Il documento di progetto originale è in [GDD.txt](GDD.txt) e resta la fonte delle regole. Questo file dice
 in che ordine vengono costruite. Ogni tappa deve lasciare una mod che si avvia e si gioca.

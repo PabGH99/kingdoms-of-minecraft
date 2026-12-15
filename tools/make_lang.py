@@ -5,7 +5,7 @@ import re
 import sys
 
 TEXTS = """
-key.category.kingdoms.kingdoms | Kingdoms of Minecraft | Kingdoms of Minecraft
+key.category.kingdoms.kingdoms | Kingdoms Arcane | Kingdoms Arcane
 key.kingdoms.register | Apri il registro reale | Open the royal register
 key.kingdoms.rally | Raduna o ferma le compagnie vicine | Rally or halt the companies nearby
 
@@ -1408,7 +1408,7 @@ gui.kingdoms.options.visible_workers | Lavoratori visibili | Visible workers
 gui.kingdoms.options.visible_workers.hint | Quanti lavoratori si vedono in ogni città. Meno se il gioco va a scatti: il lavoro non cambia. | How many workers you see in each town. Fewer if the game stutters: the work stays the same.
 gui.kingdoms.options.workers_change_blocks | Raccolti veri | Real harvests
 gui.kingdoms.options.workers_change_blocks.hint | I lavoratori raccolgono e ripiantano davvero campi e alberi | Workers really harvest and replant fields and trees
-advancement.kingdoms.arrival | Kingdoms of Minecraft | Kingdoms of Minecraft
+advancement.kingdoms.arrival | Kingdoms Arcane | Kingdoms Arcane
 advancement.kingdoms.arrival.description | Entra in un villaggio: ognuno ha un re, un esercito e una storia. Con K ne leggi il registro, con M apri la mappa. | Enter a village: each has a king, an army and a story. Press K to read its register, M to open the map.
 advancement.kingdoms.crown | Lunga vita al re! | Long live the king!
 advancement.kingdoms.crown.description | Conquista una corona e mettila in testa: da quel momento il regno è tuo. | Win a crown and put it on: from then on the realm is yours.
